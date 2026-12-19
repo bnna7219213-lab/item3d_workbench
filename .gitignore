@@ -9,6 +9,9 @@ outputs/
 smoke/
 *.log
 
+# Agent 本地状态目录（会话内部数据，不入库）
+.box-agent/
+
 # 模型权重（python pipeline/fetch_depth_model.py 下载，约 99 MB）
 models/
 
