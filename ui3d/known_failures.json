@@ -1,0 +1,20 @@
+{
+  "_说明": "人工看图判定、自动检查测不出来的项。生成 report.md / report.json 时打标记，并从“视觉可用”里剔除。只对 mode 匹配的报告生效。",
+  "items": {
+    "D31_icon_cart_glass": {
+      "kind": "known_failure",
+      "mode": "relief",
+      "reason": "车身与渐变底对比低，只抠到高饱和条；补全是条带被实心块过滤；玻璃底座未取（REPORT.md 5.1）"
+    },
+    "D32_icon_helmet": {
+      "kind": "known_failure",
+      "mode": "relief",
+      "reason": "白色头盔与白卡片同色，只抠到金色饰边；补成的是壳被过滤；网格 lowres:64（REPORT.md 5.1）"
+    },
+    "D15_ring_orb": {
+      "kind": "out_of_domain",
+      "mode": "relief",
+      "reason": "透视场景渲染，非 UI 设计图；掩码含背景块（REPORT.md 5.2）"
+    }
+  }
+}

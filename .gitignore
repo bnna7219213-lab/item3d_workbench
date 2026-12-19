@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行时产物 / 一次性调试
+outputs/
+smoke/
+*.log
+
+# 模型权重（python pipeline/fetch_depth_model.py 下载，约 99 MB）
+models/
+
+# 可重新生成的重建产物
+gen/recon/
+game/recon/
+consistency/*
+!consistency/consistency.json
+ui3d/relief/*
+!ui3d/relief/report.md
+!ui3d/relief/report.json
+ui3d/legacy/*
+!ui3d/legacy/report.md
+!ui3d/legacy/report.json
+ui3d/_dbg/
+ui3d/_sheets/
+
+# 验证集原件 / 裁图 / 参考掩码：Dribbble 等图片版权归作者，只限本地验证，不随仓库分发
+ui3d/raw/
+ui3d/images/
+ui3d/ref/
+ui3d/ref_v2/

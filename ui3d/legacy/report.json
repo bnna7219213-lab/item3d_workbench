@@ -1,0 +1,4548 @@
+{
+  "summary": {
+    "mode": "legacy",
+    "n_total": 50,
+    "n_ok": 50,
+    "iou_mean": 0.608,
+    "bfscore_mean": 0.5032,
+    "hole_iou_mean": 0.0,
+    "tex_mae_mean": 64.8302,
+    "wall_bleed_mean": 140.5138,
+    "tris_mean": 46409.7,
+    "thickness_ratio_mean": 0.1624,
+    "check_pass": {
+      "watertight": 45,
+      "winding": 45,
+      "no_degenerate": 50,
+      "tri_budget": 0,
+      "uv_valid": 50,
+      "uv_no_overlap": 50,
+      "uv_no_degenerate": 12,
+      "tex_pot": 50,
+      "normalized": 0,
+      "export_valid": 45,
+      "holes_kept": 0
+    },
+    "n_items_with_holes": 7,
+    "n_iou_ge_0.9": 19,
+    "n_game_ready_tech": 0,
+    "n_shape_plausible": 49,
+    "n_usable": 0,
+    "elapsed_sec": 322.9,
+    "known_failures": [],
+    "out_of_domain": [],
+    "n_usable_visual": 0
+  },
+  "per_item": [
+    {
+      "id": "D01_button_round_a",
+      "category": "按钮",
+      "note": "圆形图标按钮（浅蓝底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        487,
+        512
+      ],
+      "ref_coverage": 0.6331,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.51,
+      "seg": {
+        "H": 512,
+        "W": 487,
+        "mode": "color_dist",
+        "coverage": 0.36902431981519507
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.5935,
+        "bfscore": 0.3583,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 55.67,
+        "wall_bleed": 178.35
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 46990,
+        "faces": 93972,
+        "bbox": [
+          415.797,
+          431.688,
+          129.496
+        ],
+        "thickness_ratio": 0.3,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 8561745.003,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.3415,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          415.797,
+          431.6876,
+          129.4959
+        ],
+        "export_center": [
+          247.3015,
+          246.2438,
+          7.9401
+        ],
+        "export_zmin": -56.8079,
+        "export_faces": 93972
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D02_button_pill_start",
+      "category": "按钮",
+      "note": "胶囊按钮 START（浅蓝底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        518,
+        260
+      ],
+      "ref_coverage": 0.6372,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.67,
+      "seg": {
+        "H": 260,
+        "W": 518,
+        "mode": "color_dist",
+        "coverage": 0.42910602910602913
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.6848,
+        "bfscore": 0.1543,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 71.68,
+        "wall_bleed": 218.23
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 18376,
+        "faces": 36740,
+        "bbox": [
+          436.318,
+          178.063,
+          58.173
+        ],
+        "thickness_ratio": 0.1333,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2632641.093,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1293,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          436.3176,
+          178.0626,
+          58.1726
+        ],
+        "export_center": [
+          258.4282,
+          139.2125,
+          3.5363
+        ],
+        "export_zmin": -25.55,
+        "export_faces": 36740
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D03_button_pill_green",
+      "category": "按钮",
+      "note": "高光胶囊按钮（紫色星空底，带辉光）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        229
+      ],
+      "ref_coverage": 0.7249,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.86,
+      "seg": {
+        "H": 229,
+        "W": 512,
+        "mode": "color_dist",
+        "coverage": 0.6901610262008734
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9602,
+        "bfscore": 0.9225,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 41.2,
+        "wall_bleed": 187.75
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 24350,
+        "faces": 48696,
+        "bbox": [
+          478.4,
+          186.4,
+          74.211
+        ],
+        "thickness_ratio": 0.1551,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 4727922.037,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1192,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          478.4,
+          186.4,
+          74.2112
+        ],
+        "export_center": [
+          254.4,
+          107.6,
+          4.5556
+        ],
+        "export_zmin": -32.55,
+        "export_faces": 48696
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D04_button_new_level",
+      "category": "按钮",
+      "note": "红色大按钮，带凹陷图标与投影（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        752,
+        574
+      ],
+      "ref_coverage": 0.9542,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.39,
+      "seg": {
+        "H": 574,
+        "W": 752,
+        "mode": "color_dist",
+        "coverage": 0.1293252835643858
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.141,
+        "bfscore": 0.0292,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 43.31,
+        "wall_bleed": 86.58
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 12680,
+        "faces": 25340,
+        "bbox": [
+          717.346,
+          444.678,
+          96.171
+        ],
+        "thickness_ratio": 0.1341,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 3735912.111,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2676,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          717.3456,
+          444.6784,
+          96.171
+        ],
+        "export_center": [
+          375.5716,
+          312.6775,
+          5.9966
+        ],
+        "export_zmin": -42.0889,
+        "export_faces": 25340
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D05_button_chat_dark",
+      "category": "按钮",
+      "note": "深色方形按钮（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        404
+      ],
+      "ref_coverage": 0.8348,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.07,
+      "seg": {
+        "H": 404,
+        "W": 512,
+        "mode": "border_flood(tol6)",
+        "coverage": 0.22034053991336633
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.2692,
+        "bfscore": 0.3219,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 33.09,
+        "wall_bleed": 197.51
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 21822,
+        "faces": 43616,
+        "bbox": [
+          497.651,
+          294.24,
+          93.304
+        ],
+        "thickness_ratio": 0.1875,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 3111773.526,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.297,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          497.6508,
+          294.24,
+          93.3035
+        ],
+        "export_center": [
+          254.4429,
+          208.72,
+          5.7017
+        ],
+        "export_zmin": -40.95,
+        "export_faces": 43616
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D06_button_search",
+      "category": "按钮",
+      "note": "蓝色搜索按钮（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        750,
+        291
+      ],
+      "ref_coverage": 0.9125,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.72,
+      "seg": {
+        "H": 291,
+        "W": 750,
+        "mode": "color_dist",
+        "coverage": 0.1067766323024055
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1259,
+        "bfscore": 0.0436,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 79.71,
+        "wall_bleed": 59.48
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 4857,
+        "faces": 9706,
+        "bbox": [
+          727.812,
+          185.807,
+          47.495
+        ],
+        "thickness_ratio": 0.0653,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 701111.344,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0962,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          727.8125,
+          185.8072,
+          47.4952
+        ],
+        "export_center": [
+          372.6562,
+          159.4401,
+          2.8119
+        ],
+        "export_zmin": -20.9357,
+        "export_faces": 9706
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D07_button_start_game",
+      "category": "按钮",
+      "note": "绿色立体按钮（深色渐变底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        800,
+        600
+      ],
+      "ref_coverage": 0.0632,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 9.26,
+      "seg": {
+        "H": 600,
+        "W": 800,
+        "mode": "color_dist",
+        "coverage": 0.10591666666666667
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9705,
+        "bfscore": 0.478,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 74.0,
+        "wall_bleed": 110.0
+      },
+      "checks": {
+        "watertight": false,
+        "winding": false,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": false,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 7720,
+        "faces": 15392,
+        "bbox": [
+          792.5,
+          204.742,
+          50.874
+        ],
+        "thickness_ratio": 0.0642,
+        "boundary_edges": 44,
+        "nonmanifold_edges": 0,
+        "volume": null,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0949,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          792.5,
+          204.7422,
+          50.8737
+        ],
+        "export_center": [
+          397.5,
+          308.4622,
+          3.0369
+        ],
+        "export_zmin": -22.4,
+        "export_faces": 15392
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "watertight",
+          "winding",
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "export_valid"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D08_button_create_folder",
+      "category": "按钮",
+      "note": "蓝色立体按钮（浅蓝底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        800,
+        600
+      ],
+      "ref_coverage": 0.0376,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 21.8,
+      "seg": {
+        "H": 600,
+        "W": 800,
+        "mode": "color_dist",
+        "coverage": 0.09812291666666667
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9088,
+        "bfscore": 0.2067,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 62.7,
+        "wall_bleed": 146.76
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 6616,
+        "faces": 13228,
+        "bbox": [
+          313.333,
+          179.839,
+          63.699
+        ],
+        "thickness_ratio": 0.2033,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2277876.339,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.099,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          313.3334,
+          179.8393,
+          63.6995
+        ],
+        "export_center": [
+          397.5,
+          333.2529,
+          3.8498
+        ],
+        "export_zmin": -28.0,
+        "export_faces": 13228
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D09_button_wood_save",
+      "category": "按钮",
+      "note": "木牌按钮 SAVE，略微倾斜（深棕底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        346
+      ],
+      "ref_coverage": 0.8179,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.64,
+      "seg": {
+        "H": 346,
+        "W": 512,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.1373453305635838
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1746,
+        "bfscore": 0.1413,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 35.22,
+        "wall_bleed": 88.93
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 9335,
+        "faces": 18630,
+        "bbox": [
+          472.454,
+          328.294,
+          26.326
+        ],
+        "thickness_ratio": 0.0557,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 454072.436,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.006,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          472.4543,
+          328.2935,
+          26.3265
+        ],
+        "export_center": [
+          241.7788,
+          169.8976,
+          1.5762
+        ],
+        "export_zmin": -11.5871,
+        "export_faces": 18630
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D10_button_pause_push",
+      "category": "按钮",
+      "note": "黄色高光方形按钮（黑底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        1024,
+        1015
+      ],
+      "ref_coverage": 0.7383,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 2.43,
+      "seg": {
+        "H": 1015,
+        "W": 1024,
+        "mode": "color_dist",
+        "coverage": 0.07131022937192118
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.099,
+        "bfscore": 0.0,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 113.41,
+        "wall_bleed": 187.04
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 5814,
+        "faces": 11620,
+        "bbox": [
+          359.771,
+          349.135,
+          56.456
+        ],
+        "thickness_ratio": 0.1569,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 3221515.186,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0299,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          359.7714,
+          349.1353,
+          56.4563
+        ],
+        "export_center": [
+          520.9143,
+          447.9391,
+          3.3781
+        ],
+        "export_zmin": -24.85,
+        "export_faces": 11620
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D11_button_playstation",
+      "category": "按钮",
+      "note": "深色按钮（深蓝底，低对比度）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        1024,
+        663
+      ],
+      "ref_coverage": 0.6391,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 2.25,
+      "seg": {
+        "H": 663,
+        "W": 1024,
+        "mode": "grabcut",
+        "coverage": 0.6392006622360482
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9964,
+        "bfscore": 0.731,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 4.13,
+        "wall_bleed": 32.7
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 32890,
+        "faces": 65776,
+        "bbox": [
+          846.629,
+          518.286,
+          205.298
+        ],
+        "thickness_ratio": 0.2425,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 68661776.922,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1413,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          846.6286,
+          518.2857,
+          205.2982
+        ],
+        "export_center": [
+          507.4286,
+          343.2571,
+          12.6991
+        ],
+        "export_zmin": -89.95,
+        "export_faces": 65776
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D12_button_clash_chat",
+      "category": "按钮",
+      "note": "橙色方形按钮（草地纹理底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        510,
+        512
+      ],
+      "ref_coverage": 0.804,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.26,
+      "seg": {
+        "H": 512,
+        "W": 510,
+        "mode": "color_dist",
+        "coverage": 0.25610064338235294
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.3286,
+        "bfscore": 0.0229,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 90.88,
+        "wall_bleed": 157.72
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 29552,
+        "faces": 59096,
+        "bbox": [
+          439.2,
+          412.221,
+          74.063
+        ],
+        "thickness_ratio": 0.1686,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 3476605.646,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2726,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          439.2,
+          412.2209,
+          74.0631
+        ],
+        "export_center": [
+          253.2,
+          268.2895,
+          4.5644
+        ],
+        "export_zmin": -32.4671,
+        "export_faces": 59096
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D13_button_sushi_play",
+      "category": "按钮",
+      "note": "绿色胶囊按钮 Play（白底，小尺寸）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        268
+      ],
+      "ref_coverage": 0.6355,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.82,
+      "seg": {
+        "H": 268,
+        "W": 512,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.47513409514925375
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.7466,
+        "bfscore": 0.4786,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 44.7,
+        "wall_bleed": 167.04
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 22112,
+        "faces": 44040,
+        "bbox": [
+          453.6,
+          193.739,
+          63.849
+        ],
+        "thickness_ratio": 0.1408,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 3231892.079,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1625,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          453.6,
+          193.7393,
+          63.8488
+        ],
+        "export_center": [
+          250.8,
+          128.3363,
+          3.9244
+        ],
+        "export_zmin": -28.0,
+        "export_faces": 44040
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D14_switch_flip",
+      "category": "开关",
+      "note": "OFF/ON 拨动开关（浅灰底，低对比度）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        305
+      ],
+      "ref_coverage": 0.3943,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.04,
+      "seg": {
+        "H": 305,
+        "W": 512,
+        "mode": "color_dist",
+        "coverage": 0.10037141393442622
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.0849,
+        "bfscore": 0.5108,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 76.34,
+        "wall_bleed": 31.65
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 5860,
+        "faces": 11708,
+        "bbox": [
+          384.232,
+          206.95,
+          13.399
+        ],
+        "thickness_ratio": 0.0349,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 142552.366,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          384.2321,
+          206.9505,
+          13.3991
+        ],
+        "export_center": [
+          228.2207,
+          179.5667,
+          0.7495
+        ],
+        "export_zmin": -5.95,
+        "export_faces": 11708
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D15_ring_orb",
+      "category": "控件",
+      "note": "金属环 + 发光球，环内为下沉的深色底（灰色渐变底，俯视视角）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        946,
+        726
+      ],
+      "ref_coverage": 0.3076,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 3.68,
+      "seg": {
+        "H": 726,
+        "W": 946,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.38383304503811905
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.3756,
+        "bfscore": 0.5308,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 66.0,
+        "wall_bleed": 174.67
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 37923,
+        "faces": 75194,
+        "bbox": [
+          852.973,
+          537.355,
+          140.041
+        ],
+        "thickness_ratio": 0.1642,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 27719251.086,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.3112,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          852.9729,
+          537.3549,
+          140.0412
+        ],
+        "export_center": [
+          472.9173,
+          311.7543,
+          8.5909
+        ],
+        "export_zmin": -61.4297,
+        "export_faces": 75194
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D16_joystick",
+      "category": "控件",
+      "note": "摇杆（等轴测视角）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        1024,
+        941
+      ],
+      "ref_coverage": 0.4004,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 3.33,
+      "seg": {
+        "H": 941,
+        "W": 1024,
+        "mode": "border_flood(tol6)",
+        "coverage": 0.4003584534404888
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9795,
+        "bfscore": 0.991,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 37.24,
+        "wall_bleed": 90.95
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 33084,
+        "faces": 66164,
+        "bbox": [
+          912.187,
+          829.888,
+          179.821
+        ],
+        "thickness_ratio": 0.1971,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 51669607.085,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1652,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          912.1873,
+          829.8883,
+          179.8213
+        ],
+        "export_center": [
+          508.9527,
+          467.1667,
+          11.0061
+        ],
+        "export_zmin": -78.9046,
+        "export_faces": 66164
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D17_bar_clash_purple",
+      "category": "进度条",
+      "note": "紫色进度条带宝石图标（草地纹理底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        679,
+        234
+      ],
+      "ref_coverage": 0.4438,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.01,
+      "seg": {
+        "H": 234,
+        "W": 679,
+        "mode": "grabcut",
+        "coverage": 0.42379441863977946
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9587,
+        "bfscore": 0.9787,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 73.94,
+        "wall_bleed": 133.77
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 11656,
+        "faces": 23308,
+        "bbox": [
+          604.31,
+          162.819,
+          54.519
+        ],
+        "thickness_ratio": 0.0902,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2807116.452,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0656,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          604.3101,
+          162.8186,
+          54.5189
+        ],
+        "export_center": [
+          336.9538,
+          114.652,
+          3.2927
+        ],
+        "export_zmin": -23.9667,
+        "export_faces": 23308
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D18_bar_sushi_green",
+      "category": "进度条",
+      "note": "绿色进度条带加号按钮（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        171
+      ],
+      "ref_coverage": 0.5544,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.4,
+      "seg": {
+        "H": 171,
+        "W": 512,
+        "mode": "color_dist",
+        "coverage": 0.109078033625731
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.2093,
+        "bfscore": 0.0,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 78.11,
+        "wall_bleed": 197.18
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 3448,
+        "faces": 6884,
+        "bbox": [
+          392.533,
+          86.08,
+          23.729
+        ],
+        "thickness_ratio": 0.0605,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 165671.948,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          392.5333,
+          86.08,
+          23.7292
+        ],
+        "export_center": [
+          250.1333,
+          80.16,
+          1.3646
+        ],
+        "export_zmin": -10.5,
+        "export_faces": 6884
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D19_bar_sushi_2of3",
+      "category": "进度条",
+      "note": "2/3 进度条带三颗星（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        247
+      ],
+      "ref_coverage": 0.5381,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.43,
+      "seg": {
+        "H": 247,
+        "W": 512,
+        "mode": "color_dist",
+        "coverage": 0.09750600961538461
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1861,
+        "bfscore": 0.0,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 107.61,
+        "wall_bleed": 152.91
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 4204,
+        "faces": 8388,
+        "bbox": [
+          280.431,
+          132.769,
+          30.247
+        ],
+        "thickness_ratio": 0.1079,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 277026.752,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0664,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          280.4315,
+          132.7685,
+          30.2474
+        ],
+        "export_center": [
+          314.9842,
+          111.9843,
+          1.8237
+        ],
+        "export_zmin": -13.3,
+        "export_faces": 8388
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D20_gauge_ring",
+      "category": "进度条",
+      "note": "环形进度 52%，虚线环 + 中央文字（黑底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        499
+      ],
+      "ref_coverage": 0.1314,
+      "n_holes_ref": 100,
+      "ok": true,
+      "elapsed_sec": 2.6,
+      "seg": {
+        "H": 499,
+        "W": 512,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.23346301978957915
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.5061,
+        "bfscore": 0.8296,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 99,
+        "tex_mae": 118.26,
+        "wall_bleed": 109.15
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 37178,
+        "faces": 74220,
+        "bbox": [
+          330.369,
+          330.933,
+          82.914
+        ],
+        "thickness_ratio": 0.2505,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 3233984.587,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.3533,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          330.3685,
+          330.9333,
+          82.9138
+        ],
+        "export_center": [
+          253.1842,
+          251.3333,
+          5.131
+        ],
+        "export_zmin": -36.3259,
+        "export_faces": 74220
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D21_badge_diamond",
+      "category": "徽章",
+      "note": "金属徽章（深蓝底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        466,
+        512
+      ],
+      "ref_coverage": 0.501,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.87,
+      "seg": {
+        "H": 512,
+        "W": 466,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.49524711641630903
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9631,
+        "bfscore": 0.9901,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 87.65,
+        "wall_bleed": 148.38
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 58316,
+        "faces": 116604,
+        "bbox": [
+          410.08,
+          455.194,
+          114.203
+        ],
+        "thickness_ratio": 0.2509,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 9151345.464,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.3048,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          410.08,
+          455.194,
+          114.2035
+        ],
+        "export_center": [
+          231.44,
+          254.797,
+          7.0517
+        ],
+        "export_zmin": -50.05,
+        "export_faces": 116604
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D22_badge_tower",
+      "category": "徽章",
+      "note": "铜质徽章带月桂（深紫渐变底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        712,
+        744
+      ],
+      "ref_coverage": 0.557,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 2.72,
+      "seg": {
+        "H": 744,
+        "W": 712,
+        "mode": "color_dist",
+        "coverage": 0.09012361060770811
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1707,
+        "bfscore": 0.0072,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 109.66,
+        "wall_bleed": 111.38
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 7252,
+        "faces": 14444,
+        "bbox": [
+          528.728,
+          468.318,
+          14.031
+        ],
+        "thickness_ratio": 0.0265,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 441615.669,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          528.7282,
+          468.3181,
+          14.0307
+        ],
+        "export_center": [
+          350.0559,
+          376.0736,
+          0.7153
+        ],
+        "export_zmin": -6.3,
+        "export_faces": 14444
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D23_badge_sword",
+      "category": "徽章",
+      "note": "粉黄徽章带翅膀（品红径向底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        1024,
+        812
+      ],
+      "ref_coverage": 0.5124,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 4.35,
+      "seg": {
+        "H": 812,
+        "W": 1024,
+        "mode": "color_dist",
+        "coverage": 0.09835138931650246
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1952,
+        "bfscore": 0.4358,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 64.39,
+        "wall_bleed": 133.98
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 7656,
+        "faces": 15272,
+        "bbox": [
+          909.328,
+          382.644,
+          40.617
+        ],
+        "thickness_ratio": 0.0447,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2320217.754,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          909.3277,
+          382.6442,
+          40.6167
+        ],
+        "export_center": [
+          509.1091,
+          245.7675,
+          2.4583
+        ],
+        "export_zmin": -17.85,
+        "export_faces": 15272
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D24_badge_vip_tag",
+      "category": "徽章",
+      "note": "VIP 绶带标签（黑底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        999,
+        435
+      ],
+      "ref_coverage": 0.4792,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.85,
+      "seg": {
+        "H": 435,
+        "W": 999,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.44598621610115863
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9279,
+        "bfscore": 0.873,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 57.61,
+        "wall_bleed": 146.19
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 17242,
+        "faces": 34484,
+        "bbox": [
+          916.157,
+          322.089,
+          111.079
+        ],
+        "thickness_ratio": 0.1212,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 16077268.273,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1293,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          916.1574,
+          322.0889,
+          111.0786
+        ],
+        "export_center": [
+          482.5334,
+          214.1752,
+          6.7033
+        ],
+        "export_zmin": -48.836,
+        "export_faces": 34484
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D25_badge_tennis_medal",
+      "category": "徽章",
+      "note": "网球奖牌（深色网格底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        370,
+        512
+      ],
+      "ref_coverage": 0.4882,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.81,
+      "seg": {
+        "H": 512,
+        "W": 370,
+        "mode": "color_dist",
+        "coverage": 0.11029877533783784
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.2357,
+        "bfscore": 0.3074,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 131.22,
+        "wall_bleed": 150.86
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 7663,
+        "faces": 15286,
+        "bbox": [
+          254.868,
+          424.925,
+          15.304
+        ],
+        "thickness_ratio": 0.036,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 215641.36,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          254.8683,
+          424.9248,
+          15.3037
+        ],
+        "export_center": [
+          178.004,
+          256.5354,
+          0.856
+        ],
+        "export_zmin": -6.7958,
+        "export_faces": 15286
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D26_badge_tennis_rackets",
+      "category": "徽章",
+      "note": "交叉球拍徽章，含细网线（深色网格底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        467
+      ],
+      "ref_coverage": 0.5759,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.88,
+      "seg": {
+        "H": 467,
+        "W": 512,
+        "mode": "color_dist",
+        "coverage": 0.09690343950749465
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.179,
+        "bfscore": 0.3102,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 98.26,
+        "wall_bleed": 153.7
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 8553,
+        "faces": 17078,
+        "bbox": [
+          396.711,
+          390.477,
+          13.685
+        ],
+        "thickness_ratio": 0.0345,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 216224.926,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          396.7109,
+          390.477,
+          13.6851
+        ],
+        "export_center": [
+          203.2009,
+          229.0755,
+          0.7301
+        ],
+        "export_zmin": -6.1125,
+        "export_faces": 17078
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D27_panel_vip_frame",
+      "category": "面板",
+      "note": "VIP 边框 + 羊皮纸内底（黑底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        972,
+        935
+      ],
+      "ref_coverage": 0.6213,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 2.17,
+      "seg": {
+        "H": 935,
+        "W": 972,
+        "mode": "color_dist",
+        "coverage": 0.10509011685482274
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1813,
+        "bfscore": 0.0,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 87.76,
+        "wall_bleed": 198.12
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 11035,
+        "faces": 22058,
+        "bbox": [
+          764.415,
+          306.34,
+          40.496
+        ],
+        "thickness_ratio": 0.053,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2615028.732,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          764.4147,
+          306.3402,
+          40.4959
+        ],
+        "export_center": [
+          482.0552,
+          498.5772,
+          2.3705
+        ],
+        "export_zmin": -17.8774,
+        "export_faces": 22058
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D28_panel_sushi_tall",
+      "category": "面板",
+      "note": "竖向面板 +8（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        352,
+        512
+      ],
+      "ref_coverage": 0.7452,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.63,
+      "seg": {
+        "H": 512,
+        "W": 352,
+        "mode": "color_dist",
+        "coverage": 0.08186479048295454
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1138,
+        "bfscore": 0.0974,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 93.44,
+        "wall_bleed": 136.2
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 4328,
+        "faces": 8636,
+        "bbox": [
+          292.942,
+          425.241,
+          10.234
+        ],
+        "thickness_ratio": 0.0241,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 100336.671,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          292.9423,
+          425.2405,
+          10.234
+        ],
+        "export_center": [
+          171.5334,
+          259.6049,
+          0.5536
+        ],
+        "export_zmin": -4.5634,
+        "export_faces": 8636
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D29_icon_coin",
+      "category": "图标",
+      "note": "金币（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        951,
+        902
+      ],
+      "ref_coverage": 0.6007,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.99,
+      "seg": {
+        "H": 902,
+        "W": 951,
+        "mode": "color_dist",
+        "coverage": 0.09813336877274709
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.1777,
+        "bfscore": 0.2014,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 110.91,
+        "wall_bleed": 183.56
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 11510,
+        "faces": 22980,
+        "bbox": [
+          766.686,
+          747.124,
+          37.766
+        ],
+        "thickness_ratio": 0.0493,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2068134.498,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0001,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          766.6859,
+          747.1242,
+          37.766
+        ],
+        "export_center": [
+          475.928,
+          473.7567,
+          2.2552
+        ],
+        "export_zmin": -16.6278,
+        "export_faces": 22980
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D30_icon_gold_pouch",
+      "category": "图标",
+      "note": "金币袋（白底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        839,
+        929
+      ],
+      "ref_coverage": 0.5304,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 3.65,
+      "seg": {
+        "H": 929,
+        "W": 839,
+        "mode": "color_dist",
+        "coverage": 0.11834402275506106
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.2446,
+        "bfscore": 0.1095,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 92.2,
+        "wall_bleed": 175.11
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 13605,
+        "faces": 27146,
+        "bbox": [
+          535.943,
+          764.362,
+          36.39
+        ],
+        "thickness_ratio": 0.0476,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2089759.145,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          535.9425,
+          764.3619,
+          36.3901
+        ],
+        "export_center": [
+          383.4051,
+          456.3095,
+          2.2327
+        ],
+        "export_zmin": -15.9624,
+        "export_faces": 27146
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D31_icon_cart_glass",
+      "category": "图标",
+      "note": "3D 购物车 + 半透明圆角底座（粉蓝渐变底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        1024,
+        576
+      ],
+      "ref_coverage": 0.1623,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 10.4,
+      "seg": {
+        "H": 576,
+        "W": 1024,
+        "mode": "grabcut",
+        "coverage": 0.4192114935980903
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.8188,
+        "bfscore": 0.0,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 43.13,
+        "wall_bleed": 39.83
+      },
+      "checks": {
+        "watertight": false,
+        "winding": false,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": false,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 34665,
+        "faces": 69122,
+        "bbox": [
+          631.314,
+          965.714,
+          208.56
+        ],
+        "thickness_ratio": 0.216,
+        "boundary_edges": 206,
+        "nonmanifold_edges": 0,
+        "volume": null,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.136,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          631.3143,
+          965.7143,
+          208.5598
+        ],
+        "export_center": [
+          461.9429,
+          533.1428,
+          12.8689
+        ],
+        "export_zmin": -91.411,
+        "export_faces": 69122
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "watertight",
+          "winding",
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "export_valid"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D32_icon_helmet",
+      "category": "图标",
+      "note": "头盔图标（白色卡片底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        387
+      ],
+      "ref_coverage": 0.7324,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.94,
+      "seg": {
+        "H": 387,
+        "W": 512,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.24194020510335917
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.3339,
+        "bfscore": 0.0788,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 64.69,
+        "wall_bleed": 49.72
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 18614,
+        "faces": 37220,
+        "bbox": [
+          265.912,
+          310.125,
+          69.38
+        ],
+        "thickness_ratio": 0.2237,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 2379527.82,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1817,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          265.9124,
+          310.125,
+          69.3804
+        ],
+        "export_center": [
+          249.4438,
+          179.2917,
+          4.208
+        ],
+        "export_zmin": -30.4822,
+        "export_faces": 37220
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "D33_icon_compass",
+      "category": "图标",
+      "note": "罗盘图标（白色卡片底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        408
+      ],
+      "ref_coverage": 0.7252,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.12,
+      "seg": {
+        "H": 408,
+        "W": 512,
+        "mode": "border_flood(tol10)",
+        "coverage": 0.3561580882352941
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.4949,
+        "bfscore": 0.0969,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 76.54,
+        "wall_bleed": 35.53
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 27176,
+        "faces": 54348,
+        "bbox": [
+          334.879,
+          334.782,
+          104.444
+        ],
+        "thickness_ratio": 0.3119,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 5697785.188,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2028,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          334.8788,
+          334.7818,
+          104.4437
+        ],
+        "export_center": [
+          252.7421,
+          191.8091,
+          6.3718
+        ],
+        "export_zmin": -45.85,
+        "export_faces": 54348
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I01_icon_play",
+      "category": "图标",
+      "note": "播放三角（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        712,
+        784
+      ],
+      "ref_coverage": 0.485,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.0,
+      "seg": {
+        "H": 784,
+        "W": 712,
+        "mode": "alpha",
+        "coverage": 0.4850002149736299
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.991,
+        "bfscore": 0.9734,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 19.26,
+        "wall_bleed": 73.51
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 39198,
+        "faces": 78392,
+        "bbox": [
+          628.017,
+          699.067,
+          183.816
+        ],
+        "thickness_ratio": 0.2629,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 37053644.08,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1787,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          628.0166,
+          699.0666,
+          183.816
+        ],
+        "export_center": [
+          354.025,
+          389.55,
+          11.408
+        ],
+        "export_zmin": -80.5,
+        "export_faces": 78392
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I02_icon_setting",
+      "category": "图标",
+      "note": "齿轮，中心有孔（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        512
+      ],
+      "ref_coverage": 0.3886,
+      "n_holes_ref": 1,
+      "ok": true,
+      "elapsed_sec": 1.12,
+      "seg": {
+        "H": 512,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.49395751953125
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.7735,
+        "bfscore": 0.848,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 1,
+        "tex_mae": 32.28,
+        "wall_bleed": 239.31
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 48236,
+        "faces": 96468,
+        "bbox": [
+          459.04,
+          459.04,
+          131.149
+        ],
+        "thickness_ratio": 0.2857,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 12206681.814,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2132,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          459.04,
+          459.04,
+          131.1487
+        ],
+        "export_center": [
+          254.32,
+          254.32,
+          8.1189
+        ],
+        "export_zmin": -57.4555,
+        "export_faces": 96468
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I03_switch_toggle",
+      "category": "开关",
+      "note": "拨动开关（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        283
+      ],
+      "ref_coverage": 0.6365,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.65,
+      "seg": {
+        "H": 283,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.6364771974381626
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9891,
+        "bfscore": 0.8648,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 40.59,
+        "wall_bleed": 186.23
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 28534,
+        "faces": 57064,
+        "bbox": [
+          456.0,
+          229.6,
+          91.049
+        ],
+        "thickness_ratio": 0.1997,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 6559102.539,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.141,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          456.0,
+          229.6,
+          91.0492
+        ],
+        "export_center": [
+          254.4,
+          139.6,
+          5.6246
+        ],
+        "export_zmin": -39.9,
+        "export_faces": 57064
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I04_icon_trophy",
+      "category": "图标",
+      "note": "奖杯，双耳有孔（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        824,
+        969
+      ],
+      "ref_coverage": 0.4094,
+      "n_holes_ref": 2,
+      "ok": true,
+      "elapsed_sec": 0.99,
+      "seg": {
+        "H": 969,
+        "W": 824,
+        "mode": "alpha",
+        "coverage": 0.43406900317612995
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9259,
+        "bfscore": 0.8343,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 2,
+        "tex_mae": 44.44,
+        "wall_bleed": 91.43
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 35570,
+        "faces": 71136,
+        "bbox": [
+          718.963,
+          864.313,
+          200.673
+        ],
+        "thickness_ratio": 0.2322,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 50317908.843,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1965,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          718.9634,
+          864.3134,
+          200.6726
+        ],
+        "export_center": [
+          408.7969,
+          481.4719,
+          12.3692
+        ],
+        "export_zmin": -87.9671,
+        "export_faces": 71136
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I05_icon_key",
+      "category": "图标",
+      "note": "钥匙，环孔 + 细杆（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        491
+      ],
+      "ref_coverage": 0.2104,
+      "n_holes_ref": 1,
+      "ok": true,
+      "elapsed_sec": 0.66,
+      "seg": {
+        "H": 491,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.26715647275967414
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.7603,
+        "bfscore": 0.8752,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 1,
+        "tex_mae": 55.88,
+        "wall_bleed": 263.08
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 27766,
+        "faces": 55528,
+        "bbox": [
+          457.227,
+          435.835,
+          95.353
+        ],
+        "thickness_ratio": 0.2085,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 4496125.772,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2309,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          457.2267,
+          435.8352,
+          95.3526
+        ],
+        "export_center": [
+          255.0134,
+          244.4824,
+          5.8048
+        ],
+        "export_zmin": -41.8715,
+        "export_faces": 55528
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I06_icon_star",
+      "category": "图标",
+      "note": "五角星，尖角细（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        490
+      ],
+      "ref_coverage": 0.4147,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.92,
+      "seg": {
+        "H": 490,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.41472417091836733
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.984,
+        "bfscore": 0.9998,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 17.84,
+        "wall_bleed": 185.28
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 38046,
+        "faces": 76088,
+        "bbox": [
+          458.8,
+          435.112,
+          113.392
+        ],
+        "thickness_ratio": 0.2471,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 8598986.174,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1964,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          458.8,
+          435.1124,
+          113.3921
+        ],
+        "export_center": [
+          254.3333,
+          244.0438,
+          6.9997
+        ],
+        "export_zmin": -49.6963,
+        "export_faces": 76088
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I07_icon_lock",
+      "category": "图标",
+      "note": "挂锁，提环有孔（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        397,
+        512
+      ],
+      "ref_coverage": 0.5654,
+      "n_holes_ref": 1,
+      "ok": true,
+      "elapsed_sec": 0.97,
+      "seg": {
+        "H": 512,
+        "W": 397,
+        "mode": "alpha",
+        "coverage": 0.6551086272040302
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.8534,
+        "bfscore": 0.5679,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 1,
+        "tex_mae": 56.2,
+        "wall_bleed": 350.16
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 43146,
+        "faces": 86288,
+        "bbox": [
+          340.8,
+          456.0,
+          135.087
+        ],
+        "thickness_ratio": 0.2962,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 13417174.154,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1744,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          340.8,
+          456.0,
+          135.087
+        ],
+        "export_center": [
+          196.8,
+          254.4,
+          8.3935
+        ],
+        "export_zmin": -59.15,
+        "export_faces": 86288
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I08_icon_zoom",
+      "category": "图标",
+      "note": "放大镜，镜片为环（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        856,
+        856
+      ],
+      "ref_coverage": 0.3313,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.91,
+      "seg": {
+        "H": 856,
+        "W": 856,
+        "mode": "alpha",
+        "coverage": 0.33131032186217135
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9835,
+        "bfscore": 0.9823,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 33.36,
+        "wall_bleed": 95.46
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 33970,
+        "faces": 67936,
+        "bbox": [
+          762.949,
+          762.949,
+          198.895
+        ],
+        "thickness_ratio": 0.2607,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 34601353.42,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2348,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          762.9494,
+          762.9494,
+          198.8949
+        ],
+        "export_center": [
+          425.2507,
+          425.2507,
+          12.2912
+        ],
+        "export_zmin": -87.1563,
+        "export_faces": 67936
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I09_badge_medal",
+      "category": "徽章",
+      "note": "奖章带绶带（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        718,
+        927
+      ],
+      "ref_coverage": 0.5488,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.0,
+      "seg": {
+        "H": 927,
+        "W": 718,
+        "mode": "alpha",
+        "coverage": 0.5487825765565982
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.986,
+        "bfscore": 0.9742,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 44.81,
+        "wall_bleed": 124.96
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 39434,
+        "faces": 78864,
+        "bbox": [
+          617.448,
+          826.583,
+          243.927
+        ],
+        "thickness_ratio": 0.2951,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 65360352.553,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2032,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          617.4482,
+          826.5825,
+          243.9266
+        ],
+        "export_center": [
+          355.9018,
+          460.469,
+          15.0705
+        ],
+        "export_zmin": -106.8928,
+        "export_faces": 78864
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "I10_icon_gift_iso",
+      "category": "图标",
+      "note": "礼盒（等轴测视角，透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        482,
+        512
+      ],
+      "ref_coverage": 0.5673,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.16,
+      "seg": {
+        "H": 512,
+        "W": 482,
+        "mode": "alpha",
+        "coverage": 0.5673058220954357
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9883,
+        "bfscore": 0.9867,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 34.7,
+        "wall_bleed": 181.96
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 49732,
+        "faces": 99460,
+        "bbox": [
+          426.72,
+          455.718,
+          158.206
+        ],
+        "thickness_ratio": 0.3472,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 16366878.072,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2028,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          426.72,
+          455.7177,
+          158.2057
+        ],
+        "export_center": [
+          239.76,
+          254.2963,
+          9.8028
+        ],
+        "export_zmin": -69.3,
+        "export_faces": 99460
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "O01_button_fantasy",
+      "category": "按钮",
+      "note": "手绘奇幻按钮（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        197
+      ],
+      "ref_coverage": 0.6575,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.64,
+      "seg": {
+        "H": 197,
+        "W": 512,
+        "mode": "grabcut",
+        "coverage": 0.48069677982233505
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.7431,
+        "bfscore": 0.0147,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 43.5,
+        "wall_bleed": 123.3
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 14306,
+        "faces": 28608,
+        "bbox": [
+          430.165,
+          118.026,
+          46.972
+        ],
+        "thickness_ratio": 0.1092,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 1792874.075,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0971,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          430.1648,
+          118.026,
+          46.9721
+        ],
+        "export_center": [
+          246.5491,
+          95.5189,
+          2.8361
+        ],
+        "export_zmin": -20.65,
+        "export_faces": 28608
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "O02_button_ornate",
+      "category": "按钮",
+      "note": "手绘描金按钮（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        207
+      ],
+      "ref_coverage": 0.6615,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.48,
+      "seg": {
+        "H": 207,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.6614772041062802
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9872,
+        "bfscore": 0.9592,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 19.48,
+        "wall_bleed": 0.1
+      },
+      "checks": {
+        "watertight": false,
+        "winding": false,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": false,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 20477,
+        "faces": 40892,
+        "bbox": [
+          508.107,
+          147.2,
+          56.652
+        ],
+        "thickness_ratio": 0.1115,
+        "boundary_edges": 62,
+        "nonmanifold_edges": 0,
+        "volume": null,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0897,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          508.107,
+          147.2,
+          56.6516
+        ],
+        "export_center": [
+          254.4169,
+          101.6,
+          3.4143
+        ],
+        "export_zmin": -24.9115,
+        "export_faces": 40892
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "watertight",
+          "winding",
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "export_valid"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "O03_bar_loading",
+      "category": "进度条",
+      "note": "手绘加载条（透明底，细长）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        78
+      ],
+      "ref_coverage": 0.7163,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 0.23,
+      "seg": {
+        "H": 78,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.7162710336538461
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9571,
+        "bfscore": 0.9913,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 30.99,
+        "wall_bleed": 17.08
+      },
+      "checks": {
+        "watertight": false,
+        "winding": false,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": true,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": false,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 8201,
+        "faces": 16360,
+        "bbox": [
+          506.933,
+          62.483,
+          23.387
+        ],
+        "thickness_ratio": 0.0461,
+        "boundary_edges": 40,
+        "nonmanifold_edges": 0,
+        "volume": null,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          506.9333,
+          62.483,
+          23.3869
+        ],
+        "export_center": [
+          255.0667,
+          38.4667,
+          1.3285
+        ],
+        "export_zmin": -10.365,
+        "export_faces": 16360
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "watertight",
+          "winding",
+          "tri_budget",
+          "normalized",
+          "export_valid"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "O04_panel_window",
+      "category": "面板",
+      "note": "手绘窗口面板（透明底）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        512,
+        327
+      ],
+      "ref_coverage": 0.7335,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 1.03,
+      "seg": {
+        "H": 327,
+        "W": 512,
+        "mode": "alpha",
+        "coverage": 0.7335029625382263
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9824,
+        "bfscore": 0.9963,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 21.29,
+        "wall_bleed": 131.51
+      },
+      "checks": {
+        "watertight": false,
+        "winding": false,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": false,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 43722,
+        "faces": 87352,
+        "bbox": [
+          508.432,
+          305.6,
+          108.861
+        ],
+        "thickness_ratio": 0.2141,
+        "boundary_edges": 92,
+        "nonmanifold_edges": 0,
+        "volume": null,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1944,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          508.4321,
+          305.6,
+          108.8615
+        ],
+        "export_center": [
+          254.5457,
+          161.6,
+          6.7023
+        ],
+        "export_zmin": -47.7285,
+        "export_faces": 87352
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "watertight",
+          "winding",
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "export_valid"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "A01_button_ai",
+      "category": "按钮",
+      "note": "AI 生成的 3D 风格按钮（原有 gen/ 样本）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        966,
+        1024
+      ],
+      "ref_coverage": 0.3833,
+      "n_holes_ref": 0,
+      "ok": true,
+      "elapsed_sec": 3.2,
+      "seg": {
+        "H": 1024,
+        "W": 966,
+        "mode": "grabcut",
+        "coverage": 0.389063106560559
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.9692,
+        "bfscore": 0.8647,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": null,
+        "hole_recall": null,
+        "n_holes_ref": 0,
+        "tex_mae": 93.29,
+        "wall_bleed": 253.64
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": null
+      },
+      "mesh": {
+        "verts": 29670,
+        "faces": 59336,
+        "bbox": [
+          861.891,
+          536.389,
+          187.978
+        ],
+        "thickness_ratio": 0.2181,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 55733704.5,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.1415,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          861.8911,
+          536.3894,
+          187.9776
+        ],
+        "export_center": [
+          479.6218,
+          478.7852,
+          11.7068
+        ],
+        "export_zmin": -82.282,
+        "export_faces": 59336
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "A02_bar_health_ai",
+      "category": "进度条",
+      "note": "AI 生成的 3D 风格血条（原有 gen/ 样本）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        966,
+        1024
+      ],
+      "ref_coverage": 0.0994,
+      "n_holes_ref": 1,
+      "ok": true,
+      "elapsed_sec": 3.32,
+      "seg": {
+        "H": 1024,
+        "W": 966,
+        "mode": "border_flood(tol6)",
+        "coverage": 0.1481746570910973
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.6154,
+        "bfscore": 0.6592,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 1,
+        "tex_mae": 144.96,
+        "wall_bleed": 189.9
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 11364,
+        "faces": 22724,
+        "bbox": [
+          924.078,
+          251.901,
+          78.028
+        ],
+        "thickness_ratio": 0.0844,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 8778105.169,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.0841,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          924.0784,
+          251.9006,
+          78.0285
+        ],
+        "export_center": [
+          479.4719,
+          476.183,
+          4.7035
+        ],
+        "export_zmin": -34.3107,
+        "export_faces": 22724
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": true,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    },
+    {
+      "id": "A03_compass_ai",
+      "category": "控件",
+      "note": "AI 生成的 3D 风格罗盘（原有 gen/ 样本）",
+      "source_page": "本项目 gen/ 原有 AI 生成样本",
+      "license": "AI 生成（本项目原有）",
+      "size": [
+        966,
+        1024
+      ],
+      "ref_coverage": 0.3877,
+      "n_holes_ref": 4,
+      "ok": true,
+      "elapsed_sec": 4.72,
+      "seg": {
+        "H": 1024,
+        "W": 966,
+        "mode": "grabcut",
+        "coverage": 0.5082805625646998
+      },
+      "params": {
+        "mode": "legacy",
+        "res": 160
+      },
+      "conformity": {
+        "ok": true,
+        "iou": 0.5731,
+        "bfscore": 0.5291,
+        "uv_affine_inlier": 1.0,
+        "hole_iou": 0.0,
+        "hole_recall": 0.0,
+        "n_holes_ref": 4,
+        "tex_mae": 83.98,
+        "wall_bleed": 147.85
+      },
+      "checks": {
+        "watertight": true,
+        "winding": true,
+        "no_degenerate": true,
+        "tri_budget": false,
+        "uv_valid": true,
+        "uv_no_degenerate": false,
+        "uv_no_overlap": true,
+        "tex_pot": true,
+        "normalized": false,
+        "export_valid": true,
+        "holes_kept": false
+      },
+      "mesh": {
+        "verts": 45798,
+        "faces": 91592,
+        "bbox": [
+          867.189,
+          885.544,
+          311.143
+        ],
+        "thickness_ratio": 0.3514,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "volume": 115564225.577,
+        "degenerate_ratio": 0.0,
+        "duplicate_ratio": 0.0,
+        "loose_ratio": 0.0,
+        "uv_degenerate_ratio": 0.2165,
+        "uv_overlap_ratio": 0.0,
+        "export_bbox": [
+          867.1887,
+          885.5438,
+          311.1431
+        ],
+        "export_center": [
+          477.7919,
+          479.642,
+          19.2849
+        ],
+        "export_zmin": -136.2867,
+        "export_faces": 91592
+      },
+      "summary": {
+        "game_ready_tech": false,
+        "shape_plausible": false,
+        "usable": false,
+        "failed": [
+          "tri_budget",
+          "uv_no_degenerate",
+          "normalized",
+          "holes_kept"
+        ]
+      },
+      "extra": {}
+    }
+  ]
+}

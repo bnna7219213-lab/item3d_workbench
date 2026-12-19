@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>item3d 工作台 · 单图→3D</title>
+<style>
+  :root{
+    --bg:#0e1014;--panel:#171a21;--line:#2a2f3a;--txt:#e6e8ec;
+    --sub:#9aa1ad;--accent:#7c9cff;--ok:#4ade80;--err:#f87171;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg);color:var(--txt);height:100vh;display:flex;flex-direction:column}
+  header{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;
+    align-items:baseline;gap:14px;flex-shrink:0}
+  header h1{font-size:17px;margin:0;font-weight:650}
+  header .sub{font-size:12px;color:var(--sub)}
+  main{flex:1;display:flex;min-height:0}
+  .left{width:320px;border-right:1px solid var(--line);padding:16px;
+    display:flex;flex-direction:column;gap:14px;overflow-y:auto}
+  .drop{border:2px dashed var(--line);border-radius:12px;padding:22px 14px;
+    text-align:center;color:var(--sub);cursor:pointer;transition:.15s;font-size:13px}
+  .drop:hover,.drop.over{border-color:var(--accent);color:var(--txt);background:#1b2030}
+  .drop b{color:var(--accent)}
+  .sec{font-size:12px;color:var(--sub);text-transform:uppercase;letter-spacing:.5px}
+  .samples{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .samples img{width:100%;aspect-ratio:1;object-fit:contain;background:#22262f;
+    border-radius:8px;cursor:pointer;border:2px solid transparent;transition:.15s}
+  .samples img:hover{border-color:var(--accent)}
+  .samples img.active{border-color:var(--accent)}
+  .progress{height:8px;background:#22262f;border-radius:6px;overflow:hidden}
+  .progress>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+  .status{font-size:12px;color:var(--sub);min-height:16px}
+  .status.ok{color:var(--ok)}.status.err{color:var(--err)}.status.warn{color:#e6b450}
+  .scope{font-size:12px;color:#e6b450;line-height:1.55;background:#2a2314;
+    border:1px solid #5a4a1f;border-radius:8px;padding:8px 10px}
+  .modes{display:flex;gap:8px}
+  .modes button{flex:1}
+  .modehint{font-size:11px;color:var(--sub);line-height:1.5}
+  #depthBox img{width:100%;border-radius:8px;margin-top:6px;background:#22262f;display:block}
+  .stage{font-size:11px;color:var(--sub)}
+  .right{flex:1;display:flex;flex-direction:column;min-width:0}
+  #view{flex:1;position:relative;min-height:0}
+  #view canvas{display:block;width:100%;height:100%}
+  .toolbar{position:absolute;top:12px;left:12px;display:flex;gap:8px;flex-wrap:wrap}
+  button{background:#22262f;color:var(--txt);border:1px solid var(--line);
+    padding:6px 11px;border-radius:8px;cursor:pointer;font-size:12px;transition:.15s}
+  button:hover{border-color:var(--accent);color:#fff}
+  button.on{background:var(--accent);border-color:var(--accent);color:#0e1014}
+  .hint{position:absolute;bottom:12px;left:12px;font-size:11px;color:var(--sub);
+    background:#171a21cc;padding:6px 10px;border-radius:8px}
+  .dl{position:absolute;top:12px;right:12px;display:flex;gap:8px;flex-wrap:wrap;
+    justify-content:flex-end;max-width:60%}
+  .dl a{display:none}
+  .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    color:var(--sub);font-size:14px;pointer-events:none}
+  .params{display:flex;flex-direction:column;gap:8px;font-size:12px}
+  .params label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .params input[type=range]{flex:1}
+  .params .val{color:var(--accent);min-width:38px;text-align:right}
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header>
+  <h1>item3d 工作台</h1>
+  <span class="sub">立体 UI 元素 / 游戏物品图标 → 3D 浮雕模型（relief）；景物照片 → 2.5D 景深浮雕（scene）</span>
+</header>
+<main>
+  <div class="left">
+    <div class="drop" id="drop">
+      <b>拖拽物品图到此处</b><br>或点击选择文件<br><span style="font-size:11px">
+      浮雕模式：单个元素图（透明底 / 白底 / 深底 / 渐变 UI 底）<br>
+      景深模式：整幅景物 / 场景照片（2.5D 浮雕板，不是真 3D 场景）</span>
+      <input type="file" id="file" accept="image/*" hidden>
+    </div>
+
+    <div class="sec">重建模式</div>
+    <div class="modes" id="modes">
+      <button data-m="relief" class="on">浮雕板件 relief</button>
+      <button data-m="scene">景物景深 scene</button>
+    </div>
+    <div class="modehint" id="modehint"></div>
+
+    <div class="sec">示例物品</div>
+    <div class="samples" id="samples"></div>
+
+    <div class="sec">重建参数</div>
+    <div style="font-size:12px;color:var(--sub);line-height:1.5">
+      网页端用上面选中的模式（relief / scene）与默认参数（预算 5000 面、贴图 1024、LOD1/LOD2）。
+      命令行可加 <code>--mode legacy</code> / <code>--budget</code> 调整。
+    </div>
+
+    <div>
+      <div class="progress"><div id="bar"></div></div>
+      <div class="stage" id="stage"></div>
+      <div class="status" id="status"></div>
+      <div class="scope" id="scope" style="display:none"></div>
+      <div id="depthBox" style="display:none">
+        <div class="sec" style="margin-top:10px">深度图（scene）</div>
+        <img id="depthImg" alt="depth map">
+      </div>
+    </div>
+  </div>
+
+  <div class="right">
+    <div id="view">
+      <div class="empty" id="empty">上传或选择示例物品，重建后在此展示 3D 模型</div>
+      <div class="toolbar">
+        <button data-v="front" class="on">正面</button>
+        <button data-v="three_quarter_L">左前</button>
+        <button data-v="three_quarter_R">右前</button>
+        <button data-v="back">背面</button>
+        <button data-v="top_tilt">俯视</button>
+        <button data-v="profile_R">侧面</button>
+        <button id="spin">自动旋转</button>
+      </div>
+      <div class="dl" id="dl">
+        <button id="dlObj">下载 .obj</button>
+        <button id="dlMtl">下载 .mtl</button>
+        <button id="dlTex">下载 贴图</button>
+        <button id="dlDepth" style="display:none">下载 深度图</button>
+        <button id="dlZip">下载全部 .zip</button>
+      </div>
+      <div class="hint">拖拽旋转 · 滚轮缩放 · 右键平移</div>
+    </div>
+  </div>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

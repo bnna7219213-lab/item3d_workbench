@@ -1,0 +1,73 @@
+{
+  "legacy": {
+    "mode": "legacy",
+    "n_total": 50,
+    "n_ok": 50,
+    "iou_mean": 0.6274,
+    "bfscore_mean": 0.5526,
+    "hole_iou_mean": 0.0,
+    "tex_mae_mean": 65.5034,
+    "wall_bleed_mean": 145.221,
+    "tris_mean": 44813.6,
+    "thickness_ratio_mean": 0.1593,
+    "check_pass": {
+      "watertight": 44,
+      "winding": 44,
+      "no_degenerate": 50,
+      "tri_budget": 0,
+      "uv_valid": 50,
+      "uv_no_overlap": 50,
+      "uv_no_degenerate": 12,
+      "tex_pot": 50,
+      "normalized": 0,
+      "export_valid": 44,
+      "holes_kept": 0
+    },
+    "n_game_ready_tech": 0,
+    "n_shape_plausible": 49,
+    "n_usable": 0,
+    "elapsed_sec": 310.0,
+    "n_items_with_holes": 9,
+    "n_iou_ge_0.9": 20,
+    "n_usable_but_iou_lt_0.9": 0
+  },
+  "relief": {
+    "mode": "relief",
+    "n_total": 50,
+    "n_ok": 50,
+    "iou_mean": 0.975,
+    "bfscore_mean": 0.9728,
+    "hole_iou_mean": 0.8425,
+    "tex_mae_mean": 2.1742,
+    "wall_bleed_mean": 63.2632,
+    "tris_mean": 4905.8,
+    "thickness_ratio_mean": 0.1185,
+    "check_pass": {
+      "watertight": 50,
+      "winding": 50,
+      "no_degenerate": 50,
+      "tri_budget": 50,
+      "uv_valid": 50,
+      "uv_no_overlap": 50,
+      "uv_no_degenerate": 49,
+      "tex_pot": 50,
+      "normalized": 50,
+      "export_valid": 49,
+      "holes_kept": 7
+    },
+    "n_game_ready_tech": 46,
+    "n_shape_plausible": 50,
+    "n_usable": 46,
+    "elapsed_sec": 215.9,
+    "n_items_with_holes": 9,
+    "n_iou_ge_0.9": 48,
+    "n_usable_but_iou_lt_0.9": 1
+  },
+  "legacy_front_back_uv_shared_samples": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

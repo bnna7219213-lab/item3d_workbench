@@ -1,0 +1,196 @@
+{
+  "n_total": 9,
+  "per_item": [
+    {
+      "name": "bld_1_tower",
+      "domain": "bld",
+      "domain_cn": "建筑",
+      "ok": true,
+      "seg_mode": "grabcut",
+      "seg_coverage": 0.2327,
+      "verts": 18268,
+      "faces": 36532,
+      "volume_px3": 25811849.8,
+      "bbox": [
+        393.7,
+        969.8,
+        129.7
+      ],
+      "silhouette_iou_front": 0.6002,
+      "watertight": true,
+      "elapsed_sec": 6.959
+    },
+    {
+      "name": "bld_2_house",
+      "domain": "bld",
+      "domain_cn": "建筑",
+      "ok": true,
+      "seg_mode": "border_flood(tol10)",
+      "seg_coverage": 0.3973,
+      "verts": 34122,
+      "faces": 68232,
+      "volume_px3": 78161475.0,
+      "bbox": [
+        726.9,
+        817.3,
+        239.9
+      ],
+      "silhouette_iou_front": 0.6965,
+      "watertight": true,
+      "elapsed_sec": 2.911
+    },
+    {
+      "name": "bld_3_wall",
+      "domain": "bld",
+      "domain_cn": "建筑",
+      "ok": true,
+      "seg_mode": "border_flood(tol6)",
+      "seg_coverage": 0.4612,
+      "verts": 39368,
+      "faces": 78732,
+      "volume_px3": 79140496.3,
+      "bbox": [
+        887.5,
+        690.6,
+        211.2
+      ],
+      "silhouette_iou_front": 0.7377,
+      "watertight": true,
+      "elapsed_sec": 3.053
+    },
+    {
+      "name": "ui_1_button",
+      "domain": "ui",
+      "domain_cn": "游戏UI",
+      "ok": true,
+      "seg_mode": "grabcut",
+      "seg_coverage": 0.3889,
+      "verts": 29872,
+      "faces": 59740,
+      "volume_px3": 66367962.1,
+      "bbox": [
+        912.9,
+        571.4,
+        198.4
+      ],
+      "silhouette_iou_front": 0.9686,
+      "watertight": true,
+      "elapsed_sec": 2.897
+    },
+    {
+      "name": "ui_2_healthbar",
+      "domain": "ui",
+      "domain_cn": "游戏UI",
+      "ok": true,
+      "seg_mode": "border_flood(tol6)",
+      "seg_coverage": 0.1466,
+      "verts": 11296,
+      "faces": 22588,
+      "volume_px3": 10405355.1,
+      "bbox": [
+        979.4,
+        262.1,
+        82.6
+      ],
+      "silhouette_iou_front": 0.9585,
+      "watertight": true,
+      "elapsed_sec": 16.469
+    },
+    {
+      "name": "ui_3_compass",
+      "domain": "ui",
+      "domain_cn": "游戏UI",
+      "ok": true,
+      "seg_mode": "grabcut",
+      "seg_coverage": 0.5084,
+      "verts": 45758,
+      "faces": 91512,
+      "volume_px3": 137838182.6,
+      "bbox": [
+        916.4,
+        939.2,
+        330.0
+      ],
+      "silhouette_iou_front": 0.9905,
+      "watertight": true,
+      "elapsed_sec": 3.602
+    },
+    {
+      "name": "veg_1_tree",
+      "domain": "veg",
+      "domain_cn": "植被",
+      "ok": true,
+      "seg_mode": "grabcut",
+      "seg_coverage": 0.3457,
+      "verts": 32652,
+      "faces": 65300,
+      "volume_px3": 64960986.4,
+      "bbox": [
+        737.2,
+        853.0,
+        231.4
+      ],
+      "silhouette_iou_front": 0.5812,
+      "watertight": true,
+      "elapsed_sec": 4.52
+    },
+    {
+      "name": "veg_2_bush",
+      "domain": "veg",
+      "domain_cn": "植被",
+      "ok": true,
+      "seg_mode": "grabcut",
+      "seg_coverage": 0.3748,
+      "verts": 35328,
+      "faces": 70652,
+      "volume_px3": 76264294.4,
+      "bbox": [
+        819.5,
+        724.5,
+        250.1
+      ],
+      "silhouette_iou_front": 0.8392,
+      "watertight": true,
+      "elapsed_sec": 3.298
+    },
+    {
+      "name": "veg_3_mushroom",
+      "domain": "veg",
+      "domain_cn": "植被",
+      "ok": true,
+      "seg_mode": "border_flood(tol6)",
+      "seg_coverage": 0.3105,
+      "verts": 28542,
+      "faces": 57080,
+      "volume_px3": 43554477.6,
+      "bbox": [
+        723.0,
+        890.4,
+        173.8
+      ],
+      "silhouette_iou_front": 0.5132,
+      "watertight": true,
+      "elapsed_sec": 3.524
+    }
+  ],
+  "by_domain": {
+    "建筑": {
+      "n": 3,
+      "iou_mean": 0.6781,
+      "iou_min": 0.6002,
+      "iou_max": 0.7377
+    },
+    "游戏UI": {
+      "n": 3,
+      "iou_mean": 0.9725,
+      "iou_min": 0.9585,
+      "iou_max": 0.9905
+    },
+    "植被": {
+      "n": 3,
+      "iou_mean": 0.6445,
+      "iou_min": 0.5132,
+      "iou_max": 0.8392
+    }
+  }
+}

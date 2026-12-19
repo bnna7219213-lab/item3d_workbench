@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  # 浏览器端 relief 用例：CI 上强制要求 Playwright + chromium，缺环境直接失败（--require-browser）
+  browser-e2e:
+    name: relief 浏览器端到端（--require-browser）
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 安装 chromium
+        run: python -m playwright install --with-deps chromium
+
+      - name: relief 浏览器用例（缺浏览器即失败）
+        run: python tests/test_relief_browser.py --require-browser
+
+      - name: 上传截图
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relief-browser-screenshot
+          path: tests/relief_e2e_browser.png
+          if-no-files-found: ignore
+
+  # scene HTTP 用例：需要 Depth Anything V2 Small ONNX（99 MB，Apache-2.0）
+  scene-e2e:
+    name: scene HTTP 端到端（深度模型）
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 缓存深度模型
+        uses: actions/cache@v4
+        with:
+          path: models/depth_anything_v2_small
+          key: depth-anything-v2-small-fp32-99MB-v1
+
+      - name: 下载深度模型（缓存未命中时）
+        run: python pipeline/fetch_depth_model.py
+
+      - name: scene HTTP 用例
+        run: python tests/test_scene_e2e.py

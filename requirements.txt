@@ -1,0 +1,14 @@
+# item3d_workbench 依赖（Python 3.12）
+# 重建/检查
+numpy
+scipy
+scikit-image
+opencv-python-headless
+pillow
+trimesh
+fast-simplification
+# scene 模式（景物深度）
+onnxruntime
+requests
+# 浏览器端用例（tests/test_relief_browser.py）
+playwright

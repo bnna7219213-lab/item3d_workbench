@@ -1,0 +1,64 @@
+{
+  "_说明": "验证集输入定义。src 为 raw/ 下的原件；box 为原件像素坐标 [x0,y0,x1,y1] 的裁剪框（缺省则用整图）；trim=true 时按边框泛洪自动裁到元素外接框。prepare_inputs.py 据此生成 images/<id>.png。",
+  "defaults": {"margin": 0.06, "min_side": 512, "max_side": 1024},
+  "inputs": [
+    {"id": "D01_button_round_a", "src": "dr_button_concept.jpg", "box": [572, 88, 765, 292], "category": "按钮", "note": "圆形图标按钮（浅蓝底）"},
+    {"id": "D02_button_pill_start", "src": "dr_button_concept.jpg", "box": [832, 632, 1294, 836], "category": "按钮", "note": "胶囊按钮 START（浅蓝底）"},
+    {"id": "D03_button_pill_green", "src": "dr_casual_buttons.jpg", "box": [370, 185, 736, 334], "margin": 0.035, "category": "按钮", "note": "高光胶囊按钮（紫色星空底，带辉光）"},
+    {"id": "D04_button_new_level", "src": "dr_menu_buttons.png", "box": [43, 217, 783, 779], "margin": 0.008, "category": "按钮", "note": "红色大按钮，带凹陷图标与投影（白底）"},
+    {"id": "D05_button_chat_dark", "src": "dr_menu_buttons.png", "box": [44, 784, 399, 1063], "margin": 0.008, "category": "按钮", "note": "深色方形按钮（白底）"},
+    {"id": "D06_button_search", "src": "dr_menu_buttons.png", "box": [816, 784, 1554, 1063], "margin": 0.008, "category": "按钮", "note": "蓝色搜索按钮（白底）"},
+    {"id": "D07_button_start_game", "src": "dr_premium_buttons.png", "box": [0, 600, 800, 1200], "margin": 0, "category": "按钮", "note": "绿色立体按钮（深色渐变底）"},
+    {"id": "D08_button_create_folder", "src": "dr_premium_buttons.png", "box": [800, 600, 1600, 1200], "margin": 0, "category": "按钮", "note": "蓝色立体按钮（浅蓝底）"},
+    {"id": "D09_button_wood_save", "src": "dr_button_pack.jpg", "box": [716, 653, 1147, 944], "margin": 0, "category": "按钮", "note": "木牌按钮 SAVE，略微倾斜（深棕底）"},
+    {"id": "D10_button_pause_push", "src": "dr_push_button.jpg", "trim": true, "category": "按钮", "note": "黄色高光方形按钮（黑底）"},
+    {"id": "D11_button_playstation", "src": "dr_playstation.png", "box": [300, 270, 1340, 900], "category": "按钮", "note": "深色按钮（深蓝底，低对比度）"},
+    {"id": "D12_button_clash_chat", "src": "dr_clash_button.png", "box": [86, 482, 331, 728], "category": "按钮", "note": "橙色方形按钮（草地纹理底）"},
+    {"id": "D13_button_sushi_play", "src": "dr_sushi_ui.png", "box": [96, 526, 360, 649], "category": "按钮", "note": "绿色胶囊按钮 Play（白底，小尺寸）"},
+
+    {"id": "D14_switch_flip", "src": "dr_flip_switch.gif", "box": [170, 135, 420, 272], "category": "开关", "note": "OFF/ON 拨动开关（浅灰底，低对比度）"},
+    {"id": "D15_ring_orb", "src": "dr_ring_orb.png", "box": [365, 300, 1275, 990], "margin": 0.02, "category": "控件", "note": "金属环 + 发光球，环内为下沉的深色底（灰色渐变底，俯视视角）"},
+    {"id": "D16_joystick", "src": "dr_joystick.jpg", "trim": true, "category": "控件", "note": "摇杆（等轴测视角）"},
+
+    {"id": "D17_bar_clash_purple", "src": "dr_clash_button.png", "box": [87, 822, 694, 984], "category": "进度条", "note": "紫色进度条带宝石图标（草地纹理底）"},
+    {"id": "D18_bar_sushi_green", "src": "dr_sushi_ui.png", "box": [482, 385, 819, 471], "category": "进度条", "note": "绿色进度条带加号按钮（白底）"},
+    {"id": "D19_bar_sushi_2of3", "src": "dr_sushi_ui.png", "box": [861, 380, 1210, 527], "category": "进度条", "note": "2/3 进度条带三颗星（白底）"},
+    {"id": "D20_gauge_ring", "src": "dr_progress_bar.png", "box": [1140, 120, 1520, 490], "margin": 0.02, "category": "进度条", "note": "环形进度 52%，虚线环 + 中央文字（黑底）"},
+
+    {"id": "D21_badge_diamond", "src": "dr_diamond_badge.png", "trim": true, "category": "徽章", "note": "金属徽章（深蓝底）"},
+    {"id": "D22_badge_tower", "src": "dr_game_badge.png", "trim": true, "category": "徽章", "note": "铜质徽章带月桂（深紫渐变底）"},
+    {"id": "D23_badge_sword", "src": "dr_interface_badge.png", "trim": true, "category": "徽章", "note": "粉黄徽章带翅膀（品红径向底）"},
+    {"id": "D24_badge_vip_tag", "src": "dr_vip_tag.png", "trim": true, "category": "徽章", "note": "VIP 绶带标签（黑底）"},
+    {"id": "D25_badge_tennis_medal", "src": "dr_tennis_badges.jpg", "box": [125, 420, 370, 775], "category": "徽章", "note": "网球奖牌（深色网格底）"},
+    {"id": "D26_badge_tennis_rackets", "src": "dr_tennis_badges.jpg", "box": [1050, 400, 1480, 790], "margin": 0.03, "category": "徽章", "note": "交叉球拍徽章，含细网线（深色网格底）"},
+
+    {"id": "D27_panel_vip_frame", "src": "dr_vip_frame.png", "trim": true, "category": "面板", "note": "VIP 边框 + 羊皮纸内底（黑底）"},
+    {"id": "D28_panel_sushi_tall", "src": "dr_sushi_ui.png", "box": [1292, 384, 1469, 656], "category": "面板", "note": "竖向面板 +8（白底）"},
+
+    {"id": "D29_icon_coin", "src": "dr_coin.png", "trim": true, "category": "图标", "note": "金币（白底）"},
+    {"id": "D30_icon_gold_pouch", "src": "dr_gold_pouch.png", "trim": true, "category": "图标", "note": "金币袋（白底）"},
+    {"id": "D31_icon_cart_glass", "src": "dr_cart_base.png", "category": "图标", "note": "3D 购物车 + 半透明圆角底座（粉蓝渐变底）"},
+    {"id": "D32_icon_helmet", "src": "dr_game_asset_icon.jpg", "box": [1202, 613, 1507, 835], "category": "图标", "note": "头盔图标（白色卡片底）"},
+    {"id": "D33_icon_compass", "src": "dr_game_asset_icon.jpg", "box": [1202, 877, 1507, 1113], "category": "图标", "note": "罗盘图标（白色卡片底）"},
+
+    {"id": "I01_icon_play", "src": "ic_play.png", "category": "图标", "note": "播放三角（透明底）"},
+    {"id": "I02_icon_setting", "src": "ic_setting.png", "category": "图标", "note": "齿轮，中心有孔（透明底）"},
+    {"id": "I03_switch_toggle", "src": "ic_toggle.png", "category": "开关", "note": "拨动开关（透明底）"},
+    {"id": "I04_icon_trophy", "src": "ic_trophy.png", "category": "图标", "note": "奖杯，双耳有孔（透明底）"},
+    {"id": "I05_icon_key", "src": "ic_key.png", "category": "图标", "note": "钥匙，环孔 + 细杆（透明底）"},
+    {"id": "I06_icon_star", "src": "ic_star.png", "category": "图标", "note": "五角星，尖角细（透明底）"},
+    {"id": "I07_icon_lock", "src": "ic_lock.png", "category": "图标", "note": "挂锁，提环有孔（透明底）"},
+    {"id": "I08_icon_zoom", "src": "ic_zoom.png", "category": "图标", "note": "放大镜，镜片为环（透明底）"},
+    {"id": "I09_badge_medal", "src": "ic_medal.png", "category": "徽章", "note": "奖章带绶带（透明底）"},
+    {"id": "I10_icon_gift_iso", "src": "ic_gift_iso.png", "category": "图标", "note": "礼盒（等轴测视角，透明底）"},
+
+    {"id": "O01_button_fantasy", "src": "oga_fantasy_button.png", "box": [13, 151, 483, 287], "category": "按钮", "note": "手绘奇幻按钮（透明底）"},
+    {"id": "O02_button_ornate", "src": "oga_ui_button.png", "category": "按钮", "note": "手绘描金按钮（透明底）"},
+    {"id": "O03_bar_loading", "src": "oga_loading_full.png", "category": "进度条", "note": "手绘加载条（透明底，细长）"},
+    {"id": "O04_panel_window", "src": "oga_ui_window.png", "category": "面板", "note": "手绘窗口面板（透明底）"},
+
+    {"id": "A01_button_ai", "src": "../gen/ui_1_button.png", "category": "按钮", "note": "AI 生成的 3D 风格按钮（原有 gen/ 样本）"},
+    {"id": "A02_bar_health_ai", "src": "../gen/ui_2_healthbar.png", "category": "进度条", "note": "AI 生成的 3D 风格血条（原有 gen/ 样本）"},
+    {"id": "A03_compass_ai", "src": "../gen/ui_3_compass.png", "category": "控件", "note": "AI 生成的 3D 风格罗盘（原有 gen/ 样本）"}
+  ]
+}
