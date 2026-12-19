@@ -16,11 +16,33 @@
     "1650": 50
   },
   "lod2_faces": {
-    "500": 50
+    "500": 47,
+    "1000": 1,
+    "1500": 1,
+    "750": 1
   },
   "lod1_strict_hit": 50,
-  "lod2_strict_hit": 50,
+  "lod2_strict_hit": 47,
   "lod1_deviations": [],
+  "lod2_iou_min": 0.8562,
+  "lod2_iou_median": 0.9921,
+  "lod2_not_500": [
+    {
+      "id": "D15_ring_orb",
+      "faces": 1000,
+      "iou": 0.9841
+    },
+    {
+      "id": "D20_gauge_ring",
+      "faces": 1500,
+      "iou": 0.8914
+    },
+    {
+      "id": "D32_icon_helmet",
+      "faces": 750,
+      "iou": 0.8562
+    }
+  ],
   "tri_budget_pass": 50,
   "lowres_fallback": [
     {

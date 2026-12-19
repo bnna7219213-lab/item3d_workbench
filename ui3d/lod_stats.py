@@ -24,6 +24,11 @@ def collect(per_item):
     lod0 = [x["extra"]["lods"][0] for x in per_item]
     lod1v = [x["extra"]["lods"][1] for x in lod1]
     lod2v = [x["extra"]["lods"][2] for x in lod2]
+    def _iou2(x):
+        v = (x.get("metrics") or {}).get("lod_iou") or (x.get("extra") or {}).get("lod_iou") or []
+        return v[2] if len(v) > 2 else None
+
+    iou2 = [v for v in (_iou2(x) for x in lod2) if v is not None]
     return {
         "n": n,
         "lod1_present": len(lod1), "lod1_missing": missing1,
@@ -36,6 +41,10 @@ def collect(per_item):
         "lod2_strict_hit": sum(1 for v in lod2v if v == 500),
         "lod1_deviations": [{"id": x["id"], "lod1": x["extra"]["lods"][1]} for x in per_item
                             if len(x["extra"]["lods"]) > 1 and x["extra"]["lods"][1] != 1650],
+        "lod2_iou_min": round(min(iou2), 4) if iou2 else None,
+        "lod2_iou_median": round(sorted(iou2)[len(iou2) // 2], 4) if iou2 else None,
+        "lod2_not_500": [{"id": x["id"], "faces": x["extra"]["lods"][2], "iou": _iou2(x)}
+                         for x in lod2 if x["extra"]["lods"][2] != 500],
         "tri_budget_pass": sum(1 for x in per_item if x["checks"].get("tri_budget")),
         "lowres_fallback": [{"id": x["id"], "faces": x["mesh"]["faces"],
                              "decimator": x["extra"]["decimator"]}
@@ -61,6 +70,9 @@ def main(argv=None):
           % (st["lod1_strict_hit"], st["lod1_present"], st["lod2_strict_hit"], st["lod2_present"]))
     print("LOD0 面数:", st["lod0_faces"], "| tri_budget:", st["tri_budget_pass"], "/", st["n"])
     print("LOD1 偏离 1650:", [(d["id"], d["lod1"]) for d in st["lod1_deviations"]] or "无")
+    print("LOD2 轮廓 IoU: min %s / median %s | 非 500 面: %s"
+          % (st["lod2_iou_min"], st["lod2_iou_median"],
+             [(d["id"], d["faces"], d["iou"]) for d in st["lod2_not_500"]] or "无"))
     print("lowres 回退:", [(d["id"], d["faces"], d["decimator"]) for d in st["lowres_fallback"]] or "无")
     print("->", args.json)
     return 0

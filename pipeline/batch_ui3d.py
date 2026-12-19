@@ -84,6 +84,8 @@ def run_relief(rgb, alpha, out_dir, res=160, budget=EG.DEFAULT_BUDGET):
     if not rec.get("ok"):
         return rec
     rec.setdefault("params", {}).update({"mode": "relief", "budget": budget})
+    # 每级 LOD 相对 LOD0 的轮廓 IoU（质量门控预算的依据），随 extra 一起进 report.json
+    rec.setdefault("extra", {})["lod_iou"] = (rec.get("metrics") or {}).get("lod_iou")
     return rec
 
 

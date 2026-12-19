@@ -37,6 +37,8 @@ DEFAULTS = {
     "lods": (1.0, 0.33, 0.10),
 }
 
+LOD_IOU_MIN = 0.95     # LOD 轮廓 IoU 下限：粗体素兜底低于它时，允许该级放宽（普通 2× 目标 / 带真孔 3× 目标，且 ≤20% / 30% LOD0）
+
 
 # ---------------- 1. 分割 ----------------
 def segment_holes(rgb, alpha):
@@ -608,6 +610,18 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
 
     cn, cuv, kind = finish(v0, f0)
     obj = export_mesh(out_dir, "item_model", v0, f0, cn, cuv, tex_path, nrm_path, glb=True)
+
+    # LOD 细节守护：用"相对 LOD0 的正交剪影 IoU"衡量每级丢了多少轮廓；
+    # 粗体素兜底如果掉得太多，允许把该级放宽到 2× 目标（上限 20% LOD0），先保形再保面数。
+    crop = EG.make_crop(mask) if mask is not None else None
+    sil0 = EG.raster_silhouette(v0, f0, crop) if crop is not None else None
+
+    def lod_iou(mesh):
+        if sil0 is None:
+            return 1.0
+        sil = EG.raster_silhouette(mesh[0], mesh[1], crop)
+        u = np.logical_or(sil0, sil).sum()
+        return float(np.logical_and(sil0, sil).sum()) / float(u) if u else 1.0
     # LOD1 / LOD2：同一套贴图；极端减面若破坏流形则逐步放宽目标，仍不行再用粗体素重建兜底
     for i in (1, 2):            # 先清掉上次运行留下的旧 LOD，避免生成失败时残留旧文件
         for ext in (".obj", ".mtl"):
@@ -615,15 +629,18 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
             if os.path.exists(pth):
                 os.remove(pth)
     lod_tris = [int(len(f0))]
+    lod_ious = [1.0]
     for i, frac in enumerate(p["lods"][1:], start=1):
         target = max(60, int(p["budget"] * frac))
         out = None
+        from_coarse = False
         if len(f0) > target:
             # 顺序：QEM 目标 -> 粗体素重建 -> 逐步放宽目标（先保预算，再保存在）
             if has_qem():
                 out = _qem_lod(v0, f0, target)
             if out is None:
                 out = coarse_lod(hf, target, p)
+                from_coarse = out is not None
             if out is None and has_qem():
                 for t in (int(target * 1.5), target * 2, target * 3):
                     out = _qem_lod(v0, f0, t)
@@ -631,9 +648,38 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
                         break
         if out is None:
             continue
+        iou = lod_iou(out)
+        if from_coarse and iou < LOD_IOU_MIN:
+            # 兜底掉得太多：在预算上限内找更好的候选（面数小的优先，过门槛即停）
+            # 带真孔的样本放宽到 30% 预算，并优先用 QEM——QEM 从 LOD0 网格来，孔不会被粗体素填掉
+            has_holes = bool(holes is not None and np.any(holes))
+            cap = int(p["budget"] * (0.30 if has_holes else 0.20))
+            cands = []
+            if has_holes:
+                for t2 in (int(target * 1.5), target * 2, target * 3):
+                    if target < t2 <= cap:
+                        q = _qem_lod(v0, f0, t2)
+                        if q is not None:
+                            cands.append(q)
+            for t2 in (int(target * 1.5), target * 2):
+                if target < t2 <= cap:
+                    c = coarse_lod(hf, t2, p)
+                    if c is not None:
+                        cands.append(c)
+            cands.sort(key=lambda m: len(m[1]))
+            best = (out, iou)
+            for m in cands:
+                mi = lod_iou(m)
+                if mi >= LOD_IOU_MIN:
+                    best = (m, mi)
+                    break
+                if mi > best[1]:
+                    best = (m, mi)
+            out, iou = best
         c2, u2, _k = finish(out[0], out[1])
         export_mesh(out_dir, "item_model_lod%d" % i, out[0], out[1], c2, u2, tex_path, nrm_path)
         lod_tris.append(int(len(out[1])))
+        lod_ious.append(round(iou, 4))
 
     # 展开成"每角一个顶点"的形式，供评估与预览使用
     P, N, T, F = unindex(v0, f0, cn, cuv)
@@ -645,7 +691,7 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
         "bbox": [float(ext[0]), float(ext[1]), float(ext[2])],
         "volume_px3_abs": vol,
         "thickness_px": hf["T"], "bevel_px": hf["r"],
-        "lod_tris": lod_tris,
+        "lod_tris": lod_tris, "lod_iou": lod_ious,
         "face_kinds": {"front": int((kind == 0).sum()), "side": int((kind == 1).sum()),
                        "back": int((kind == 2).sum())},
     }
