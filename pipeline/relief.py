@@ -554,6 +554,43 @@ def export_mesh(out_dir, name, verts, faces, cn, cuv, tex_path, nrm_path, glb=Fa
 
 
 # ---------------- 主入口 ----------------
+def _qem_lod(v, f, t):
+    """QEM 到 t 面 + finalize；不满足水密/绕向或超面数返回 None。"""
+    cand = qem(v, f, t)
+    if cand is None:
+        return None
+    fin = finalize_mesh(*cand)
+    if fin is None or len(fin[1]) > max(t, 200):
+        return None
+    return fin[0], fin[1]
+
+
+def coarse_lod(hf, target, p):
+    """LOD 兜底：QEM 在低面数下过不了水密时，改用更粗的体素重建，再 QEM 到目标。
+
+    低面数时"224 网格硬简化"容易出细长薄片，焊接后破面/非流形；粗体素重建（res 96→32）
+    的网格更"方"，QEM + finalize_mesh 更容易过（见 ui3d/LOD_REPORT.md 第 5 节）。
+    没有 fast-simplification 时退化为"找一档 MC 面数已进预算的 res"。返回 (verts, faces) 或 None。
+    """
+    for res in (96, 80, 64, 56, 48, 40, 32, 28, 24, 20, 16):
+        vol, origin, sp = build_volume(hf["f2d"], hf["zf"], res)
+        v, f = mc_mesh(vol, origin, sp)
+        if len(f) <= target:
+            fin = finalize_mesh(v, f)
+            if fin is not None:
+                return fin[0], fin[1]
+            continue
+        if not has_qem():
+            continue
+        cand = qem(v, f, target)
+        if cand is None:
+            continue
+        fin = finalize_mesh(*cand)
+        if fin is not None and len(fin[1]) <= max(target, 200):
+            return fin[0], fin[1]
+    return None
+
+
 def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
     """hf 之后的公共尾段：网格 -> 图集 -> 法线/UV -> 导出 -> LOD -> 指标。relief / scene 共用。"""
     (v0, f0), info = build_lowpoly(hf["f2d"], hf["zf"], p["budget"], p["grid_res"], p)
@@ -571,20 +608,27 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
 
     cn, cuv, kind = finish(v0, f0)
     obj = export_mesh(out_dir, "item_model", v0, f0, cn, cuv, tex_path, nrm_path, glb=True)
-    # LOD1 / LOD2：同一套贴图；极端减面若破坏流形则逐步放宽目标
+    # LOD1 / LOD2：同一套贴图；极端减面若破坏流形则逐步放宽目标，仍不行再用粗体素重建兜底
+    for i in (1, 2):            # 先清掉上次运行留下的旧 LOD，避免生成失败时残留旧文件
+        for ext in (".obj", ".mtl"):
+            pth = os.path.join(out_dir, "item_model_lod%d%s" % (i, ext))
+            if os.path.exists(pth):
+                os.remove(pth)
     lod_tris = [int(len(f0))]
     for i, frac in enumerate(p["lods"][1:], start=1):
         target = max(60, int(p["budget"] * frac))
         out = None
-        if has_qem() and len(f0) > target:
-            for t in (target, int(target * 1.5), target * 2, target * 3):
-                cand = qem(v0, f0, t)
-                if cand is None:
-                    continue
-                fin = finalize_mesh(*cand)
-                if fin is not None and len(fin[1]) <= max(t, 200):
-                    out = (fin[0], fin[1])
-                    break
+        if len(f0) > target:
+            # 顺序：QEM 目标 -> 粗体素重建 -> 逐步放宽目标（先保预算，再保存在）
+            if has_qem():
+                out = _qem_lod(v0, f0, target)
+            if out is None:
+                out = coarse_lod(hf, target, p)
+            if out is None and has_qem():
+                for t in (int(target * 1.5), target * 2, target * 3):
+                    out = _qem_lod(v0, f0, t)
+                    if out is not None:
+                        break
         if out is None:
             continue
         c2, u2, _k = finish(out[0], out[1])

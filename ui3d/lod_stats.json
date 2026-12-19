@@ -1,0 +1,42 @@
+{
+  "n": 50,
+  "lod1_present": 50,
+  "lod1_missing": [],
+  "lod2_present": 50,
+  "lod2_missing": [],
+  "lod2_missing_rate": 0.0,
+  "lod0_faces": {
+    "5000": 45,
+    "4998": 2,
+    "3348": 1,
+    "3632": 1,
+    "3350": 1
+  },
+  "lod1_faces": {
+    "1650": 50
+  },
+  "lod2_faces": {
+    "500": 50
+  },
+  "lod1_strict_hit": 50,
+  "lod2_strict_hit": 50,
+  "lod1_deviations": [],
+  "tri_budget_pass": 50,
+  "lowres_fallback": [
+    {
+      "id": "D15_ring_orb",
+      "faces": 3348,
+      "decimator": "lowres:40"
+    },
+    {
+      "id": "D22_badge_tower",
+      "faces": 3632,
+      "decimator": "lowres:32"
+    },
+    {
+      "id": "D32_icon_helmet",
+      "faces": 3350,
+      "decimator": "lowres:64"
+    }
+  ]
+}

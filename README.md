@@ -54,7 +54,7 @@ item3d_workbench/
 │                test_relief_browser.py  # 浏览器端 relief 用例（模式切换 → 上传 → 预览/报告回归）
 ├── samples/     I01–I12 原创物品图标 + _contact_sheet.png
 ├── consistency/ 一致性测试产物（逐项 OBJ/贴图 + consistency.json + 对比拼图）
-├── ui3d/        立体 UI 验证集：sources.json  inputs.json  images/  legacy/  relief/  REPORT.md
+├── ui3d/        立体 UI 验证集：sources.json  inputs.json  images/  legacy/  relief/  REPORT.md  LOD_REPORT.md
 ├── models/      depth_anything_v2_small/  # 景物深度模型（fetch_depth_model.py 下载，不入库）
 ├── docs/        depth_scene_assessment.md # 「景物→3D」可行性评估
 ├── outputs/     每次重建按 job id 存产物
@@ -96,7 +96,8 @@ relief / scene 的产物布局相同（`item_model.obj/.mtl`、`item_texture.png
 
 50 张单个立体 UI 元素（33 张 Dribbble 真实设计稿、10 张 3dicons、4 张 OpenGameArt、3 张本项目 AI 生成样本），
 用同一套口径评估符合度与游戏 3D 模型要求。结论、验收清单与逐项数据见 `ui3d/REPORT.md`
-（验收清单在第 3.1 节，D31/D32 两张已知失败项及原因在第 5.1 节；已知失败 / 域外样本登记在 `ui3d/known_failures.json`，`report.md` 备注列会标出），
+（验收清单在第 3.1 节，D31/D32 两张已知失败项及原因在第 5.1 节；已知失败 / 域外样本登记在 `ui3d/known_failures.json`，`report.md` 备注列会标出；
+LOD2 缺失率与面数预算见 `ui3d/LOD_REPORT.md`），
 前后对比图 `ui3d/compare_legacy_vs_relief.png`。
 
 ```

@@ -36,7 +36,7 @@
       "D15_ring_orb"
     ],
     "n_usable_visual": 47,
-    "elapsed_sec": 288.0
+    "elapsed_sec": 259.5
   },
   "per_item": [
     {
@@ -52,7 +52,7 @@
       "ref_coverage": 0.6331,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.34,
+      "elapsed_sec": 2.39,
       "seg": {
         "H": 512,
         "W": 487,
@@ -154,7 +154,7 @@
       "ref_coverage": 0.6372,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.95,
+      "elapsed_sec": 0.79,
       "seg": {
         "H": 260,
         "W": 518,
@@ -256,7 +256,7 @@
       "ref_coverage": 0.7249,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.08,
+      "elapsed_sec": 0.82,
       "seg": {
         "H": 229,
         "W": 512,
@@ -358,7 +358,7 @@
       "ref_coverage": 0.9542,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.06,
+      "elapsed_sec": 2.31,
       "seg": {
         "H": 574,
         "W": 752,
@@ -460,7 +460,7 @@
       "ref_coverage": 0.8348,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.81,
+      "elapsed_sec": 1.53,
       "seg": {
         "H": 404,
         "W": 512,
@@ -543,7 +543,7 @@
         "lods": [
           5000,
           1650,
-          1000
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 180276
@@ -562,7 +562,7 @@
       "ref_coverage": 0.9125,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.63,
+      "elapsed_sec": 1.28,
       "seg": {
         "H": 291,
         "W": 750,
@@ -664,7 +664,7 @@
       "ref_coverage": 0.0632,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 16.56,
+      "elapsed_sec": 14.45,
       "seg": {
         "H": 600,
         "W": 800,
@@ -766,7 +766,7 @@
       "ref_coverage": 0.0376,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 19.49,
+      "elapsed_sec": 17.51,
       "seg": {
         "H": 600,
         "W": 800,
@@ -868,7 +868,7 @@
       "ref_coverage": 0.8179,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.46,
+      "elapsed_sec": 1.27,
       "seg": {
         "H": 346,
         "W": 512,
@@ -970,7 +970,7 @@
       "ref_coverage": 0.7383,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 5.22,
+      "elapsed_sec": 4.34,
       "seg": {
         "H": 1015,
         "W": 1024,
@@ -1053,7 +1053,7 @@
         "lods": [
           5000,
           1650,
-          1000
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 208692
@@ -1072,7 +1072,7 @@
       "ref_coverage": 0.6391,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.99,
+      "elapsed_sec": 2.51,
       "seg": {
         "H": 663,
         "W": 1024,
@@ -1174,7 +1174,7 @@
       "ref_coverage": 0.804,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.26,
+      "elapsed_sec": 1.83,
       "seg": {
         "H": 512,
         "W": 510,
@@ -1256,7 +1256,8 @@
         "normal_map": "item_normal.png",
         "lods": [
           5000,
-          3300
+          1650,
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 237058
@@ -1275,7 +1276,7 @@
       "ref_coverage": 0.6355,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.97,
+      "elapsed_sec": 0.93,
       "seg": {
         "H": 268,
         "W": 512,
@@ -1358,7 +1359,7 @@
         "lods": [
           4998,
           1650,
-          750
+          500
         ],
         "decimator": "fast-simplification(weld 1e-04)",
         "high_tris": 93296
@@ -1377,7 +1378,7 @@
       "ref_coverage": 0.3943,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.35,
+      "elapsed_sec": 2.33,
       "seg": {
         "H": 305,
         "W": 512,
@@ -1460,7 +1461,7 @@
         "lods": [
           5000,
           1650,
-          750
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 67960
@@ -1479,7 +1480,7 @@
       "ref_coverage": 0.3102,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 15.73,
+      "elapsed_sec": 14.47,
       "seg": {
         "H": 726,
         "W": 946,
@@ -1561,8 +1562,8 @@
         "normal_map": "item_normal.png",
         "lods": [
           3348,
-          2474,
-          1000
+          1650,
+          500
         ],
         "decimator": "lowres:40",
         "high_tris": 123076
@@ -1583,7 +1584,7 @@
       "ref_coverage": 0.4004,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.31,
+      "elapsed_sec": 3.72,
       "seg": {
         "H": 941,
         "W": 1024,
@@ -1685,7 +1686,7 @@
       "ref_coverage": 0.4438,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.49,
+      "elapsed_sec": 2.06,
       "seg": {
         "H": 234,
         "W": 679,
@@ -1787,7 +1788,7 @@
       "ref_coverage": 0.5544,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.71,
+      "elapsed_sec": 0.54,
       "seg": {
         "H": 171,
         "W": 512,
@@ -1889,7 +1890,7 @@
       "ref_coverage": 0.5381,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.95,
+      "elapsed_sec": 0.72,
       "seg": {
         "H": 247,
         "W": 512,
@@ -1991,7 +1992,7 @@
       "ref_coverage": 0.1314,
       "n_holes_ref": 100,
       "ok": true,
-      "elapsed_sec": 5.57,
+      "elapsed_sec": 5.29,
       "seg": {
         "H": 499,
         "W": 512,
@@ -2074,7 +2075,7 @@
         "lods": [
           5000,
           1650,
-          1500
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 118034
@@ -2093,7 +2094,7 @@
       "ref_coverage": 0.501,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.63,
+      "elapsed_sec": 1.7,
       "seg": {
         "H": 512,
         "W": 466,
@@ -2195,7 +2196,7 @@
       "ref_coverage": 0.557,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 5.39,
+      "elapsed_sec": 5.27,
       "seg": {
         "H": 744,
         "W": 712,
@@ -2278,7 +2279,7 @@
         "lods": [
           3632,
           1650,
-          750
+          500
         ],
         "decimator": "lowres:32",
         "high_tris": 200596
@@ -2297,7 +2298,7 @@
       "ref_coverage": 0.5124,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 5.14,
+      "elapsed_sec": 4.55,
       "seg": {
         "H": 812,
         "W": 1024,
@@ -2399,7 +2400,7 @@
       "ref_coverage": 0.4727,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 8.06,
+      "elapsed_sec": 6.56,
       "seg": {
         "H": 435,
         "W": 999,
@@ -2501,7 +2502,7 @@
       "ref_coverage": 0.4882,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.85,
+      "elapsed_sec": 1.2,
       "seg": {
         "H": 512,
         "W": 370,
@@ -2603,7 +2604,7 @@
       "ref_coverage": 0.5759,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.67,
+      "elapsed_sec": 1.6,
       "seg": {
         "H": 467,
         "W": 512,
@@ -2685,7 +2686,8 @@
         "normal_map": "item_normal.png",
         "lods": [
           5000,
-          3300
+          1650,
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 180265
@@ -2786,7 +2788,8 @@
         "normal_map": "item_normal.png",
         "lods": [
           5000,
-          4950
+          1650,
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 177138
@@ -2805,7 +2808,7 @@
       "ref_coverage": 0.7452,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.06,
+      "elapsed_sec": 1.0,
       "seg": {
         "H": 512,
         "W": 352,
@@ -2907,7 +2910,7 @@
       "ref_coverage": 0.6007,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.27,
+      "elapsed_sec": 3.07,
       "seg": {
         "H": 902,
         "W": 951,
@@ -3009,7 +3012,7 @@
       "ref_coverage": 0.5304,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.81,
+      "elapsed_sec": 4.7,
       "seg": {
         "H": 929,
         "W": 839,
@@ -3111,7 +3114,7 @@
       "ref_coverage": 0.0229,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 14.65,
+      "elapsed_sec": 14.54,
       "seg": {
         "H": 576,
         "W": 1024,
@@ -3215,7 +3218,7 @@
       "ref_coverage": 0.0881,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.03,
+      "elapsed_sec": 4.1,
       "seg": {
         "H": 387,
         "W": 512,
@@ -3298,7 +3301,7 @@
         "lods": [
           3350,
           1650,
-          1500
+          500
         ],
         "decimator": "lowres:64",
         "high_tris": 53476
@@ -3319,7 +3322,7 @@
       "ref_coverage": 0.3562,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.97,
+      "elapsed_sec": 3.08,
       "seg": {
         "H": 408,
         "W": 512,
@@ -3421,7 +3424,7 @@
       "ref_coverage": 0.485,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.74,
+      "elapsed_sec": 0.76,
       "seg": {
         "H": 784,
         "W": 712,
@@ -3522,7 +3525,7 @@
       "ref_coverage": 0.3886,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 0.67,
+      "elapsed_sec": 0.68,
       "seg": {
         "H": 512,
         "W": 512,
@@ -3623,7 +3626,7 @@
       "ref_coverage": 0.6365,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.45,
+      "elapsed_sec": 0.46,
       "seg": {
         "H": 283,
         "W": 512,
@@ -3724,7 +3727,7 @@
       "ref_coverage": 0.4094,
       "n_holes_ref": 2,
       "ok": true,
-      "elapsed_sec": 0.92,
+      "elapsed_sec": 0.95,
       "seg": {
         "H": 969,
         "W": 824,
@@ -3825,7 +3828,7 @@
       "ref_coverage": 0.2104,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 0.57,
+      "elapsed_sec": 0.6,
       "seg": {
         "H": 491,
         "W": 512,
@@ -3926,7 +3929,7 @@
       "ref_coverage": 0.4147,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.62,
+      "elapsed_sec": 0.65,
       "seg": {
         "H": 490,
         "W": 512,
@@ -4128,7 +4131,7 @@
       "ref_coverage": 0.3313,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.91,
+      "elapsed_sec": 0.93,
       "seg": {
         "H": 856,
         "W": 856,
@@ -4229,7 +4232,7 @@
       "ref_coverage": 0.5488,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.85,
+      "elapsed_sec": 0.88,
       "seg": {
         "H": 927,
         "W": 718,
@@ -4330,7 +4333,7 @@
       "ref_coverage": 0.5673,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.72,
+      "elapsed_sec": 0.74,
       "seg": {
         "H": 512,
         "W": 482,
@@ -4431,7 +4434,7 @@
       "ref_coverage": 0.6575,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.88,
+      "elapsed_sec": 0.86,
       "seg": {
         "H": 197,
         "W": 512,
@@ -4514,7 +4517,7 @@
         "lods": [
           5000,
           1650,
-          1500
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 86004
@@ -4634,7 +4637,7 @@
       "ref_coverage": 0.7163,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.25,
+      "elapsed_sec": 0.27,
       "seg": {
         "H": 78,
         "W": 512,
@@ -4715,7 +4718,7 @@
         "normal_map": "item_normal.png",
         "lods": [
           5000,
-          2474,
+          1650,
           500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
@@ -4836,7 +4839,7 @@
       "ref_coverage": 0.3833,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.93,
+      "elapsed_sec": 4.32,
       "seg": {
         "H": 1024,
         "W": 966,
@@ -4918,8 +4921,8 @@
         "normal_map": "item_normal.png",
         "lods": [
           5000,
-          3300,
-          1000
+          1650,
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 111162
@@ -4938,7 +4941,7 @@
       "ref_coverage": 0.0994,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 21.33,
+      "elapsed_sec": 23.15,
       "seg": {
         "H": 1024,
         "W": 966,
@@ -5021,7 +5024,7 @@
         "lods": [
           5000,
           1650,
-          750
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 41040
@@ -5040,7 +5043,7 @@
       "ref_coverage": 0.3877,
       "n_holes_ref": 4,
       "ok": true,
-      "elapsed_sec": 4.58,
+      "elapsed_sec": 4.71,
       "seg": {
         "H": 1024,
         "W": 966,
@@ -5122,7 +5125,8 @@
         "normal_map": "item_normal.png",
         "lods": [
           5000,
-          2474
+          1650,
+          500
         ],
         "decimator": "fast-simplification(weld 1e-09)",
         "high_tris": 196172
