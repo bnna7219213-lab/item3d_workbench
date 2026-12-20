@@ -60,9 +60,21 @@ def _run_job(job_id, img_path, mode="relief"):
             JOBS[job_id].update(status="error", error=str(e), progress=100)
 
 
+def _pkg_version(name):
+    """已安装包的版本号；没装返回 None。"""
+    try:
+        from importlib import metadata
+        return metadata.version(name)
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def _capabilities():
-    """运行环境能力：可选依赖是否可用（web 控制台据此显示 pymeshlab 是否生效）。"""
-    caps = {"pymeshlab": False, "fast_simplification": False, "depth_model": False}
+    """运行环境能力：可选依赖是否可用 + 版本号（web 控制台据此显示 pymeshlab 是否生效）。"""
+    caps = {"pymeshlab": False, "pymeshlab_version": _pkg_version("pymeshlab"),
+            "fast_simplification": False,
+            "fast_simplification_version": _pkg_version("fast-simplification"),
+            "depth_model": False}
     try:
         import relief
         caps["pymeshlab"] = bool(relief.has_pm())

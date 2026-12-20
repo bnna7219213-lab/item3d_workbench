@@ -155,8 +155,12 @@ def main(argv=None):
             check(page.eval_on_selector("#dlObj", "e => getComputedStyle(e).display") != "none",
                   "下载按钮已出现（dlObj）")
             # 运行环境 + LOD 信息（web 控制台能看到 pymeshlab 是否生效）
-            check("pymeshlab" in page.inner_text("#caps"), "运行环境行显示 pymeshlab 状态（%s）"
-                  % page.inner_text("#caps"))
+            caps_txt = page.inner_text("#caps")
+            check("pymeshlab" in caps_txt, "运行环境行显示 pymeshlab 状态（%s）" % caps_txt)
+            h0 = json.loads(http(base + "/api/health")[1])
+            if h0.get("pymeshlab"):
+                check(bool(h0.get("pymeshlab_version")) and h0["pymeshlab_version"] in caps_txt,
+                      "/api/health 返回 pymeshlab 版本并在界面显示（%s）" % h0.get("pymeshlab_version"))
             page.wait_for_function(
                 "() => /LOD/.test(document.getElementById('meta').textContent)", timeout=20000)
             meta = page.inner_text("#meta")

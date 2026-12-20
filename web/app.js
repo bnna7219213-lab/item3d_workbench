@@ -238,7 +238,7 @@ $('modehint').textContent = MODE_HINT.relief;
 // 运行环境能力（/api/health）：pymeshlab 是否生效、深度模型是否就绪
 fetch('/api/health').then(r => r.json()).then(h => {
   const parts = [
-    'pymeshlab ' + (h.pymeshlab ? '可用' : '未装（回退 fast-simplification）'),
+    'pymeshlab ' + (h.pymeshlab ? (h.pymeshlab_version || '可用') : '未装（回退 fast-simplification）'),
     '深度模型 ' + (h.depth_model ? '就绪' : '未下载'),
   ];
   const box = $('caps');

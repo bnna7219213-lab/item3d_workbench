@@ -1,0 +1,6 @@
+# 部署镜像附加依赖（在 requirements.txt 之上）
+#
+# pymeshlab 采用 GPL-3.0：随镜像分发时需遵守 GPL（提供对应源码/许可声明）。
+# 若产品需要闭源分发，请用 `docker build --build-arg WITH_PYMESHLAB=0` 构建，
+# 运行时会自动回退到 fast-simplification → 粗体素。详见 docs/LICENSES.md。
+pymeshlab==2025.7.post1

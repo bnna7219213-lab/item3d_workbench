@@ -147,6 +147,18 @@ Dribbble 图片版权归各自作者，只用于本地验证，不要随产物�
 本地直接跑 `python tests/test_relief_browser.py`（不带 `--require-browser`）时，缺浏览器打印 `SKIP` 并退出 0，不挡本地开发；
 想在本地也强制校验，加 `--require-browser`。
 
+## 部署（Docker）
+
+```bash
+docker build -t item3d-workbench .                                      # 含 pymeshlab 2025.7.post1（GPL-3.0）
+docker build --build-arg WITH_PYMESHLAB=0 -t item3d-workbench:no-gpl .  # 闭源分发：不装 pymeshlab
+docker run -p 8788:8788 -v "$PWD/models:/app/models" item3d-workbench
+```
+
+镜像内 `/api/health` 返回 `pymeshlab` / `pymeshlab_version` / `fast_simplification_version` / `depth_model`；
+web 左下角显示 `pymeshlab 2025.7.post1`。许可与 GPL 合规（含 `WITH_PYMESHLAB=0` 的取舍）见 `docs/LICENSES.md`。
+深度模型（99 MB）不打包，首次用 scene 模式前执行 `python pipeline/fetch_depth_model.py` 或挂载 `models/`。
+
 ## 依赖
 
 `pip install -r requirements.txt`（CI 与本地共用；opencv 用 headless 版即可，代码里没有 GUI 调用）。
