@@ -154,6 +154,14 @@ def main(argv=None):
                   "relief 完成后不显示「下载 深度图」")
             check(page.eval_on_selector("#dlObj", "e => getComputedStyle(e).display") != "none",
                   "下载按钮已出现（dlObj）")
+            # 运行环境 + LOD 信息（web 控制台能看到 pymeshlab 是否生效）
+            check("pymeshlab" in page.inner_text("#caps"), "运行环境行显示 pymeshlab 状态（%s）"
+                  % page.inner_text("#caps"))
+            page.wait_for_function(
+                "() => /LOD/.test(document.getElementById('meta').textContent)", timeout=20000)
+            meta = page.inner_text("#meta")
+            check("LOD" in meta and any(k in meta for k in ("pymeshlab", "fast-simplification", "qem")),
+                  "LOD 信息显示面数与减面器（%s）" % meta)
 
             # 5) 网络：模型 / 贴图 / 法线贴图都 200，且不请求 item_depth.png
             urls = [(u, s) for u, s in responses]
@@ -184,6 +192,12 @@ def main(argv=None):
                 check("item_depth.png" not in (rep.get("artifacts") or []), "report.artifacts 不含 item_depth.png")
                 js = json.loads(http(base + "/api/job/" + jid)[1])
                 check(js.get("mode") == "relief" and js.get("status") == "done", "job payload: mode=relief / status=done")
+                caps = json.loads(http(base + "/api/health")[1])
+                src = (rep.get("extra") or {}).get("lod_src") or []
+                if caps.get("pymeshlab"):
+                    check("pymeshlab" in src, "server 进程确实调用了 pymeshlab（lod_src=%s）" % src)
+                else:
+                    check(bool(src), "未装 pymeshlab 时走了回退（lod_src=%s）" % src)
 
             # 7) 任务完成后再切一次模式：状态不串（深度图仍隐藏）
             page.click('#modes button[data-m="scene"]')

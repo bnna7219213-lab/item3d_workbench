@@ -105,6 +105,16 @@ function loadArtifacts(jid, arts = []) {
   $('dlTex').onclick = () => window.open(base + 'item_texture.png');
   $('dlZip').onclick = () => window.open(`/api/download/${jid}`);
   ['dlObj', 'dlMtl', 'dlTex', 'dlZip'].forEach(id => $(id).style.display = '');
+  // 管线信息：LOD 面数与减面器（web 控制台可直接看到 pymeshlab 是否生效）
+  fetch(base + 'report.json').then(r => r.json()).then(rep => {
+    const ex = rep.extra || {};
+    const lods = ex.lods || [];
+    const src = (ex.lod_src || []).slice(1).join(' / ') || '';
+    const box = $('meta');
+    box.style.display = '';
+    box.textContent = 'LOD：' + (lods.length ? lods.join(' / ') + ' 面' : '-') +
+                      (src ? ' · 减面：' + src : '');
+  }).catch(() => {});
   // scene 模式附带深度图：下载按钮 + 左侧缩略图
   const hasDepth = arts.indexOf('item_depth.png') >= 0;
   $('dlDepth').style.display = hasDepth ? '' : 'none';
@@ -224,3 +234,14 @@ document.querySelectorAll('#modes button').forEach(b => {
   };
 });
 $('modehint').textContent = MODE_HINT.relief;
+
+// 运行环境能力（/api/health）：pymeshlab 是否生效、深度模型是否就绪
+fetch('/api/health').then(r => r.json()).then(h => {
+  const parts = [
+    'pymeshlab ' + (h.pymeshlab ? '可用' : '未装（回退 fast-simplification）'),
+    '深度模型 ' + (h.depth_model ? '就绪' : '未下载'),
+  ];
+  const box = $('caps');
+  box.style.display = '';
+  box.textContent = parts.join(' · ');
+}).catch(() => {});

@@ -36,7 +36,7 @@
       "D15_ring_orb"
     ],
     "n_usable_visual": 47,
-    "elapsed_sec": 254.3
+    "elapsed_sec": 294.1
   },
   "per_item": [
     {
@@ -52,7 +52,7 @@
       "ref_coverage": 0.6331,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.41,
+      "elapsed_sec": 3.53,
       "seg": {
         "H": 512,
         "W": 487,
@@ -141,8 +141,13 @@
         "high_tris": 179080,
         "lod_iou": [
           1.0,
-          0.9975,
-          0.9957
+          0.9979,
+          0.9966
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -159,7 +164,7 @@
       "ref_coverage": 0.6372,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.8,
+      "elapsed_sec": 1.05,
       "seg": {
         "H": 260,
         "W": 518,
@@ -248,8 +253,13 @@
         "high_tris": 92128,
         "lod_iou": [
           1.0,
-          0.9982,
-          0.9937
+          0.9985,
+          0.9977
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -266,7 +276,7 @@
       "ref_coverage": 0.7249,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.83,
+      "elapsed_sec": 1.11,
       "seg": {
         "H": 229,
         "W": 512,
@@ -355,8 +365,13 @@
         "high_tris": 88924,
         "lod_iou": [
           1.0,
-          0.9976,
-          0.9941
+          0.9977,
+          0.9955
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -373,7 +388,7 @@
       "ref_coverage": 0.9542,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.25,
+      "elapsed_sec": 2.77,
       "seg": {
         "H": 574,
         "W": 752,
@@ -462,8 +477,13 @@
         "high_tris": 198596,
         "lod_iou": [
           1.0,
-          0.9989,
-          0.9924
+          0.9997,
+          0.9995
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -480,7 +500,7 @@
       "ref_coverage": 0.8348,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.58,
+      "elapsed_sec": 1.86,
       "seg": {
         "H": 404,
         "W": 512,
@@ -569,8 +589,13 @@
         "high_tris": 180276,
         "lod_iou": [
           1.0,
-          0.9991,
-          0.9963
+          0.9995,
+          0.999
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -587,7 +612,7 @@
       "ref_coverage": 0.9125,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.26,
+      "elapsed_sec": 1.44,
       "seg": {
         "H": 291,
         "W": 750,
@@ -676,8 +701,13 @@
         "high_tris": 98588,
         "lod_iou": [
           1.0,
-          0.9986,
-          0.9942
+          0.9989,
+          0.9982
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -694,7 +724,7 @@
       "ref_coverage": 0.0632,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 14.22,
+      "elapsed_sec": 15.36,
       "seg": {
         "H": 600,
         "W": 800,
@@ -784,7 +814,12 @@
         "lod_iou": [
           1.0,
           0.9998,
-          0.9991
+          0.9992
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "pymeshlab"
         ]
       }
     },
@@ -801,7 +836,7 @@
       "ref_coverage": 0.0376,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 17.13,
+      "elapsed_sec": 18.43,
       "seg": {
         "H": 600,
         "W": 800,
@@ -892,6 +927,11 @@
           1.0,
           0.9997,
           0.9981
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "qem"
         ]
       }
     },
@@ -908,7 +948,7 @@
       "ref_coverage": 0.8179,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.26,
+      "elapsed_sec": 1.54,
       "seg": {
         "H": 346,
         "W": 512,
@@ -997,8 +1037,13 @@
         "high_tris": 165904,
         "lod_iou": [
           1.0,
-          0.9972,
-          0.9943
+          0.9974,
+          0.9962
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1015,7 +1060,7 @@
       "ref_coverage": 0.7383,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.28,
+      "elapsed_sec": 4.91,
       "seg": {
         "H": 1015,
         "W": 1024,
@@ -1104,8 +1149,13 @@
         "high_tris": 208692,
         "lod_iou": [
           1.0,
-          0.9985,
-          0.9984
+          0.9991,
+          0.998
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1122,7 +1172,7 @@
       "ref_coverage": 0.6391,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.53,
+      "elapsed_sec": 2.93,
       "seg": {
         "H": 663,
         "W": 1024,
@@ -1211,8 +1261,13 @@
         "high_tris": 108640,
         "lod_iou": [
           1.0,
-          0.9995,
-          0.998
+          0.9997,
+          0.9994
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1229,7 +1284,7 @@
       "ref_coverage": 0.804,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.82,
+      "elapsed_sec": 1.96,
       "seg": {
         "H": 512,
         "W": 510,
@@ -1318,8 +1373,13 @@
         "high_tris": 237058,
         "lod_iou": [
           1.0,
-          0.9938,
-          0.9886
+          0.9942,
+          0.9872
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1336,7 +1396,7 @@
       "ref_coverage": 0.6355,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.94,
+      "elapsed_sec": 1.22,
       "seg": {
         "H": 268,
         "W": 512,
@@ -1425,8 +1485,13 @@
         "high_tris": 93296,
         "lod_iou": [
           1.0,
-          0.999,
-          0.9977
+          0.9993,
+          0.9985
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-04)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1443,7 +1508,7 @@
       "ref_coverage": 0.3943,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.24,
+      "elapsed_sec": 3.01,
       "seg": {
         "H": 305,
         "W": 512,
@@ -1532,8 +1597,13 @@
         "high_tris": 67960,
         "lod_iou": [
           1.0,
-          0.9954,
-          0.9926
+          0.9984,
+          0.997
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1550,7 +1620,7 @@
       "ref_coverage": 0.3102,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 13.91,
+      "elapsed_sec": 17.52,
       "seg": {
         "H": 726,
         "W": 946,
@@ -1633,14 +1703,19 @@
         "lods": [
           3348,
           1650,
-          1000
+          500
         ],
         "decimator": "lowres:40",
         "high_tris": 123076,
         "lod_iou": [
           1.0,
-          0.9302,
-          0.9841
+          0.9927,
+          0.968
+        ],
+        "lod_src": [
+          "lowres:40",
+          "pymeshlab",
+          "pymeshlab"
         ]
       },
       "known": "out_of_domain",
@@ -1659,7 +1734,7 @@
       "ref_coverage": 0.4004,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.65,
+      "elapsed_sec": 4.3,
       "seg": {
         "H": 941,
         "W": 1024,
@@ -1748,8 +1823,13 @@
         "high_tris": 123784,
         "lod_iou": [
           1.0,
-          0.9957,
-          0.9928
+          0.9963,
+          0.9946
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1766,7 +1846,7 @@
       "ref_coverage": 0.4438,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 2.06,
+      "elapsed_sec": 2.25,
       "seg": {
         "H": 234,
         "W": 679,
@@ -1855,8 +1935,13 @@
         "high_tris": 45960,
         "lod_iou": [
           1.0,
-          0.9965,
-          0.9836
+          0.9976,
+          0.995
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1873,7 +1958,7 @@
       "ref_coverage": 0.5544,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.56,
+      "elapsed_sec": 0.71,
       "seg": {
         "H": 171,
         "W": 512,
@@ -1962,8 +2047,13 @@
         "high_tris": 52172,
         "lod_iou": [
           1.0,
-          0.9993,
-          0.9985
+          0.9995,
+          0.9992
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -1980,7 +2070,7 @@
       "ref_coverage": 0.5381,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.72,
+      "elapsed_sec": 0.98,
       "seg": {
         "H": 247,
         "W": 512,
@@ -2069,8 +2159,13 @@
         "high_tris": 74368,
         "lod_iou": [
           1.0,
-          0.9969,
-          0.9938
+          0.9983,
+          0.9956
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2087,7 +2182,7 @@
       "ref_coverage": 0.1314,
       "n_holes_ref": 100,
       "ok": true,
-      "elapsed_sec": 5.24,
+      "elapsed_sec": 6.08,
       "seg": {
         "H": 499,
         "W": 512,
@@ -2176,8 +2271,13 @@
         "high_tris": 118034,
         "lod_iou": [
           1.0,
-          0.9028,
-          0.8914
+          0.945,
+          0.9374
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2194,7 +2294,7 @@
       "ref_coverage": 0.501,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.58,
+      "elapsed_sec": 1.87,
       "seg": {
         "H": 512,
         "W": 466,
@@ -2283,8 +2383,13 @@
         "high_tris": 195524,
         "lod_iou": [
           1.0,
-          0.9898,
-          0.9435
+          0.9941,
+          0.9857
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2301,7 +2406,7 @@
       "ref_coverage": 0.557,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 5.13,
+      "elapsed_sec": 5.47,
       "seg": {
         "H": 744,
         "W": 712,
@@ -2390,8 +2495,13 @@
         "high_tris": 200596,
         "lod_iou": [
           1.0,
-          0.9973,
-          0.9567
+          0.9974,
+          0.9816
+        ],
+        "lod_src": [
+          "lowres:32",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2408,7 +2518,7 @@
       "ref_coverage": 0.5124,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.48,
+      "elapsed_sec": 4.9,
       "seg": {
         "H": 812,
         "W": 1024,
@@ -2499,6 +2609,11 @@
           1.0,
           0.9964,
           0.9895
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "qem"
         ]
       }
     },
@@ -2515,7 +2630,7 @@
       "ref_coverage": 0.4727,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 6.6,
+      "elapsed_sec": 7.37,
       "seg": {
         "H": 435,
         "W": 999,
@@ -2604,8 +2719,13 @@
         "high_tris": 65396,
         "lod_iou": [
           1.0,
-          0.9962,
-          0.9582
+          0.9972,
+          0.9941
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2622,7 +2742,7 @@
       "ref_coverage": 0.4882,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.2,
+      "elapsed_sec": 1.48,
       "seg": {
         "H": 512,
         "W": 370,
@@ -2711,8 +2831,13 @@
         "high_tris": 116864,
         "lod_iou": [
           1.0,
-          0.9967,
+          0.997,
           0.9939
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "qem"
         ]
       }
     },
@@ -2729,7 +2854,7 @@
       "ref_coverage": 0.5759,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.59,
+      "elapsed_sec": 1.7,
       "seg": {
         "H": 467,
         "W": 512,
@@ -2818,8 +2943,13 @@
         "high_tris": 180265,
         "lod_iou": [
           1.0,
-          0.9934,
-          0.9863
+          0.9947,
+          0.9884
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2836,7 +2966,7 @@
       "ref_coverage": 0.6213,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.67,
+      "elapsed_sec": 3.89,
       "seg": {
         "H": 935,
         "W": 972,
@@ -2925,8 +3055,13 @@
         "high_tris": 177138,
         "lod_iou": [
           1.0,
-          0.9949,
-          0.9924
+          0.9978,
+          0.9947
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -2943,7 +3078,7 @@
       "ref_coverage": 0.7452,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 1.03,
+      "elapsed_sec": 1.31,
       "seg": {
         "H": 512,
         "W": 352,
@@ -3032,8 +3167,13 @@
         "high_tris": 138360,
         "lod_iou": [
           1.0,
-          0.9993,
-          0.9969
+          0.9995,
+          0.9991
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -3050,7 +3190,7 @@
       "ref_coverage": 0.6007,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.19,
+      "elapsed_sec": 3.49,
       "seg": {
         "H": 902,
         "W": 951,
@@ -3139,8 +3279,13 @@
         "high_tris": 180096,
         "lod_iou": [
           1.0,
-          0.9972,
-          0.9893
+          0.9979,
+          0.9958
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -3157,7 +3302,7 @@
       "ref_coverage": 0.5304,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.82,
+      "elapsed_sec": 5.26,
       "seg": {
         "H": 929,
         "W": 839,
@@ -3246,8 +3391,13 @@
         "high_tris": 158292,
         "lod_iou": [
           1.0,
-          0.9954,
-          0.983
+          0.9958,
+          0.9874
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -3264,7 +3414,7 @@
       "ref_coverage": 0.0229,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 14.49,
+      "elapsed_sec": 15.69,
       "seg": {
         "H": 576,
         "W": 1024,
@@ -3353,8 +3503,13 @@
         "high_tris": 10432,
         "lod_iou": [
           1.0,
-          0.973,
-          0.9307
+          0.9802,
+          0.9511
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       },
       "known": "known_failure",
@@ -3373,7 +3528,7 @@
       "ref_coverage": 0.0881,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 4.2,
+      "elapsed_sec": 4.45,
       "seg": {
         "H": 387,
         "W": 512,
@@ -3456,14 +3611,19 @@
         "lods": [
           3350,
           1650,
-          750
+          500
         ],
         "decimator": "lowres:64",
         "high_tris": 53476,
         "lod_iou": [
           1.0,
-          0.9884,
-          0.8562
+          0.9899,
+          0.9568
+        ],
+        "lod_src": [
+          "lowres:64",
+          "pymeshlab",
+          "pymeshlab"
         ]
       },
       "known": "known_failure",
@@ -3482,7 +3642,7 @@
       "ref_coverage": 0.3562,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.16,
+      "elapsed_sec": 3.44,
       "seg": {
         "H": 408,
         "W": 512,
@@ -3572,7 +3732,12 @@
         "lod_iou": [
           1.0,
           0.9943,
-          0.9815
+          0.9863
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "pymeshlab"
         ]
       }
     },
@@ -3589,7 +3754,7 @@
       "ref_coverage": 0.485,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.78,
+      "elapsed_sec": 0.97,
       "seg": {
         "H": 784,
         "W": 712,
@@ -3677,8 +3842,13 @@
         "high_tris": 123996,
         "lod_iou": [
           1.0,
-          0.9977,
-          0.9966
+          0.9982,
+          0.9978
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -3695,7 +3865,7 @@
       "ref_coverage": 0.3886,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 0.68,
+      "elapsed_sec": 0.95,
       "seg": {
         "H": 512,
         "W": 512,
@@ -3784,7 +3954,12 @@
         "lod_iou": [
           1.0,
           0.9934,
-          0.9694
+          0.9836
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "pymeshlab"
         ]
       }
     },
@@ -3801,7 +3976,7 @@
       "ref_coverage": 0.6365,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.44,
+      "elapsed_sec": 0.64,
       "seg": {
         "H": 283,
         "W": 512,
@@ -3889,8 +4064,13 @@
         "high_tris": 95424,
         "lod_iou": [
           1.0,
-          0.998,
-          0.9953
+          0.9984,
+          0.9972
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -3907,7 +4087,7 @@
       "ref_coverage": 0.4094,
       "n_holes_ref": 2,
       "ok": true,
-      "elapsed_sec": 0.88,
+      "elapsed_sec": 1.11,
       "seg": {
         "H": 969,
         "W": 824,
@@ -3995,8 +4175,13 @@
         "high_tris": 125184,
         "lod_iou": [
           1.0,
-          0.9941,
-          0.9846
+          0.9944,
+          0.9866
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4013,7 +4198,7 @@
       "ref_coverage": 0.2104,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 0.57,
+      "elapsed_sec": 0.78,
       "seg": {
         "H": 491,
         "W": 512,
@@ -4101,8 +4286,13 @@
         "high_tris": 103552,
         "lod_iou": [
           1.0,
-          0.9914,
-          0.9803
+          0.9923,
+          0.9839
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4119,7 +4309,7 @@
       "ref_coverage": 0.4147,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.66,
+      "elapsed_sec": 0.82,
       "seg": {
         "H": 490,
         "W": 512,
@@ -4209,6 +4399,11 @@
           1.0,
           0.996,
           0.9927
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "qem"
         ]
       }
     },
@@ -4225,7 +4420,7 @@
       "ref_coverage": 0.5654,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 0.58,
+      "elapsed_sec": 0.82,
       "seg": {
         "H": 512,
         "W": 397,
@@ -4313,8 +4508,13 @@
         "high_tris": 136912,
         "lod_iou": [
           1.0,
-          0.9977,
-          0.9913
+          0.9985,
+          0.9967
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4331,7 +4531,7 @@
       "ref_coverage": 0.3313,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.81,
+      "elapsed_sec": 1.02,
       "seg": {
         "H": 856,
         "W": 856,
@@ -4419,8 +4619,13 @@
         "high_tris": 114828,
         "lod_iou": [
           1.0,
-          0.9963,
-          0.994
+          0.9969,
+          0.9956
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4437,7 +4642,7 @@
       "ref_coverage": 0.5488,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.81,
+      "elapsed_sec": 1.03,
       "seg": {
         "H": 927,
         "W": 718,
@@ -4527,6 +4732,11 @@
           1.0,
           0.9975,
           0.9921
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "qem",
+          "qem"
         ]
       }
     },
@@ -4543,7 +4753,7 @@
       "ref_coverage": 0.5673,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.72,
+      "elapsed_sec": 0.92,
       "seg": {
         "H": 512,
         "W": 482,
@@ -4631,8 +4841,13 @@
         "high_tris": 160036,
         "lod_iou": [
           1.0,
-          0.9977,
-          0.9932
+          0.9983,
+          0.9966
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4649,7 +4864,7 @@
       "ref_coverage": 0.6575,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.83,
+      "elapsed_sec": 0.96,
       "seg": {
         "H": 197,
         "W": 512,
@@ -4738,8 +4953,13 @@
         "high_tris": 86004,
         "lod_iou": [
           1.0,
-          0.9912,
-          0.9676
+          0.996,
+          0.9934
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4756,7 +4976,7 @@
       "ref_coverage": 0.6615,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.39,
+      "elapsed_sec": 0.54,
       "seg": {
         "H": 207,
         "W": 512,
@@ -4844,8 +5064,13 @@
         "high_tris": 76236,
         "lod_iou": [
           1.0,
-          0.9969,
-          0.9901
+          0.9985,
+          0.9973
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4862,7 +5087,7 @@
       "ref_coverage": 0.7163,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.27,
+      "elapsed_sec": 0.44,
       "seg": {
         "H": 78,
         "W": 512,
@@ -4950,8 +5175,13 @@
         "high_tris": 33104,
         "lod_iou": [
           1.0,
-          0.9867,
-          0.9814
+          0.9954,
+          0.9909
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -4968,7 +5198,7 @@
       "ref_coverage": 0.7335,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 0.57,
+      "elapsed_sec": 0.78,
       "seg": {
         "H": 327,
         "W": 512,
@@ -5056,8 +5286,13 @@
         "high_tris": 142200,
         "lod_iou": [
           1.0,
-          0.9943,
-          0.9861
+          0.9945,
+          0.9866
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -5074,7 +5309,7 @@
       "ref_coverage": 0.3833,
       "n_holes_ref": 0,
       "ok": true,
-      "elapsed_sec": 3.99,
+      "elapsed_sec": 4.4,
       "seg": {
         "H": 1024,
         "W": 966,
@@ -5163,8 +5398,13 @@
         "high_tris": 111162,
         "lod_iou": [
           1.0,
-          0.9899,
-          0.9891
+          0.9966,
+          0.9937
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -5181,7 +5421,7 @@
       "ref_coverage": 0.0994,
       "n_holes_ref": 1,
       "ok": true,
-      "elapsed_sec": 21.82,
+      "elapsed_sec": 23.16,
       "seg": {
         "H": 1024,
         "W": 966,
@@ -5270,8 +5510,13 @@
         "high_tris": 41040,
         "lod_iou": [
           1.0,
-          0.9886,
-          0.9645
+          0.9894,
+          0.9808
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     },
@@ -5288,7 +5533,7 @@
       "ref_coverage": 0.3877,
       "n_holes_ref": 4,
       "ok": true,
-      "elapsed_sec": 4.51,
+      "elapsed_sec": 5.03,
       "seg": {
         "H": 1024,
         "W": 966,
@@ -5377,8 +5622,13 @@
         "high_tris": 196172,
         "lod_iou": [
           1.0,
-          0.9865,
-          0.9683
+          0.9919,
+          0.9717
+        ],
+        "lod_src": [
+          "fast-simplification(weld 1e-09)",
+          "pymeshlab",
+          "pymeshlab"
         ]
       }
     }

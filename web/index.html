@@ -35,6 +35,8 @@
   .status.ok{color:var(--ok)}.status.err{color:var(--err)}.status.warn{color:#e6b450}
   .scope{font-size:12px;color:#e6b450;line-height:1.55;background:#2a2314;
     border:1px solid #5a4a1f;border-radius:8px;padding:8px 10px}
+  .caps,.meta{font-size:11px;color:var(--sub);line-height:1.5;background:#171a21;
+    border:1px solid var(--line);border-radius:8px;padding:6px 8px}
   .modes{display:flex;gap:8px}
   .modes button{flex:1}
   .modehint{font-size:11px;color:var(--sub);line-height:1.5}
@@ -102,6 +104,8 @@
       <div class="stage" id="stage"></div>
       <div class="status" id="status"></div>
       <div class="scope" id="scope" style="display:none"></div>
+      <div class="meta" id="meta" style="display:none"></div>
+      <div class="caps" id="caps" style="display:none"></div>
       <div id="depthBox" style="display:none">
         <div class="sec" style="margin-top:10px">深度图（scene）</div>
         <img id="depthImg" alt="depth map">

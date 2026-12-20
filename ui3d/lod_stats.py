@@ -49,6 +49,9 @@ def collect(per_item):
         "lowres_fallback": [{"id": x["id"], "faces": x["mesh"]["faces"],
                              "decimator": x["extra"]["decimator"]}
                             for x in per_item if str(x["extra"].get("decimator", "")).startswith("lowres")],
+        "lod_src": dict(collections.Counter(
+            " / ".join(x["extra"].get("lod_src") or [])
+            for x in per_item if x["extra"].get("lod_src"))),
     }
 
 
@@ -74,6 +77,7 @@ def main(argv=None):
           % (st["lod2_iou_min"], st["lod2_iou_median"],
              [(d["id"], d["faces"], d["iou"]) for d in st["lod2_not_500"]] or "无"))
     print("lowres 回退:", [(d["id"], d["faces"], d["decimator"]) for d in st["lowres_fallback"]] or "无")
+    print("LOD 减面器:", st["lod_src"])
     print("->", args.json)
     return 0
 

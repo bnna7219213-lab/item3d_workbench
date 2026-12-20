@@ -593,6 +593,41 @@ def coarse_lod(hf, target, p):
     return None
 
 
+_PM_OK = None
+
+
+def has_pm():
+    """pymeshlab 是否可用（可选依赖，GPL-3.0；缺失时自动回退 QEM / 粗体素）。"""
+    global _PM_OK
+    if _PM_OK is None:
+        try:
+            import pymeshlab  # noqa: F401
+            _PM_OK = True
+        except Exception:  # noqa: BLE001
+            _PM_OK = False
+    return _PM_OK
+
+
+def _pm_lod(v, f, t):
+    """pymeshlab 拓扑保持减面（preservetopology 保孔/保连通分量）；不可用或结果不水密返回 None。"""
+    if not has_pm():
+        return None
+    import pymeshlab as pm
+    try:
+        ms = pm.MeshSet()
+        ms.add_mesh(pm.Mesh(vertex_matrix=np.asarray(v, np.float64),
+                            face_matrix=np.asarray(f, np.int64)))
+        ms.apply_filter("meshing_decimation_quadric_edge_collapse", targetfacenum=int(t),
+                        preservetopology=True, preserveboundary=True,
+                        optimalplacement=True, qualitythr=0.3)
+        m = ms.current_mesh()
+        out = (np.asarray(m.vertex_matrix(), np.float64), np.asarray(m.face_matrix(), np.int64))
+    except Exception:  # noqa: BLE001
+        return None
+    fin = finalize_mesh(*out)
+    return None if fin is None else (fin[0], fin[1])
+
+
 def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
     """hf 之后的公共尾段：网格 -> 图集 -> 法线/UV -> 导出 -> LOD -> 指标。relief / scene 共用。"""
     (v0, f0), info = build_lowpoly(hf["f2d"], hf["zf"], p["budget"], p["grid_res"], p)
@@ -630,56 +665,49 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
                 os.remove(pth)
     lod_tris = [int(len(f0))]
     lod_ious = [1.0]
+    lod_src = [info.get("decimator") or "none"]
     for i, frac in enumerate(p["lods"][1:], start=1):
         target = max(60, int(p["budget"] * frac))
-        out = None
-        from_coarse = False
-        if len(f0) > target:
-            # 顺序：QEM 目标 -> 粗体素重建 -> 逐步放宽目标（先保预算，再保存在）
-            if has_qem():
-                out = _qem_lod(v0, f0, target)
-            if out is None:
-                out = coarse_lod(hf, target, p)
-                from_coarse = out is not None
-            if out is None and has_qem():
-                for t in (int(target * 1.5), target * 2, target * 3):
-                    out = _qem_lod(v0, f0, t)
-                    if out is not None:
-                        break
-        if out is None:
+        if len(f0) <= target:
             continue
-        iou = lod_iou(out)
-        if from_coarse and iou < LOD_IOU_MIN:
-            # 兜底掉得太多：在预算上限内找更好的候选（面数小的优先，过门槛即停）
-            # 带真孔的样本放宽到 30% 预算，并优先用 QEM——QEM 从 LOD0 网格来，孔不会被粗体素填掉
-            has_holes = bool(holes is not None and np.any(holes))
-            cap = int(p["budget"] * (0.30 if has_holes else 0.20))
-            cands = []
-            if has_holes:
-                for t2 in (int(target * 1.5), target * 2, target * 3):
-                    if target < t2 <= cap:
-                        q = _qem_lod(v0, f0, t2)
-                        if q is not None:
-                            cands.append(q)
-            for t2 in (int(target * 1.5), target * 2):
-                if target < t2 <= cap:
-                    c = coarse_lod(hf, t2, p)
-                    if c is not None:
-                        cands.append(c)
-            cands.sort(key=lambda m: len(m[1]))
-            best = (out, iou)
-            for m in cands:
-                mi = lod_iou(m)
-                if mi >= LOD_IOU_MIN:
-                    best = (m, mi)
-                    break
-                if mi > best[1]:
-                    best = (m, mi)
-            out, iou = best
+        has_holes = bool(holes is not None and np.any(holes))
+        cap = int(p["budget"] * (0.30 if has_holes else 0.20))
+        tiers = [target] + [t for t in (int(target * 1.5), target * 2, target * 3)
+                            if target < t <= cap]
+        cands = []                       # (faces, iou, mesh, source)
+
+        def add(m, src):
+            if m is not None:
+                cands.append((len(m[1]), lod_iou(m), m, src))
+
+        # 1) 目标面数：pymeshlab（拓扑保持，可选）-> fast-simplification QEM
+        if has_pm():
+            for t in tiers:
+                add(_pm_lod(v0, f0, t), "pymeshlab")
+        if has_qem():
+            add(_qem_lod(v0, f0, target), "qem")
+        # 2) 仍不过门槛：加粗体素兜底，再放宽到预算上限
+        if not any(c[1] >= LOD_IOU_MIN for c in cands):
+            add(coarse_lod(hf, target, p), "coarse")
+        if not any(c[1] >= LOD_IOU_MIN for c in cands):
+            for t in tiers[1:]:
+                if has_qem():
+                    add(_qem_lod(v0, f0, t), "qem")
+                add(coarse_lod(hf, t, p), "coarse")
+        if not cands:
+            continue
+        passing = [c for c in cands if c[1] >= LOD_IOU_MIN]
+        if passing:                      # 过门槛：面数优先（同面数取 IoU 高）
+            passing.sort(key=lambda c: (c[0], -c[1]))
+            _faces, iou, out, src = passing[0]
+        else:                            # 都不过：IoU 优先（同 IoU 取面数少）
+            cands.sort(key=lambda c: (-c[1], c[0]))
+            _faces, iou, out, src = cands[0]
         c2, u2, _k = finish(out[0], out[1])
         export_mesh(out_dir, "item_model_lod%d" % i, out[0], out[1], c2, u2, tex_path, nrm_path)
         lod_tris.append(int(len(out[1])))
         lod_ious.append(round(iou, 4))
+        lod_src.append(src)
 
     # 展开成"每角一个顶点"的形式，供评估与预览使用
     P, N, T, F = unindex(v0, f0, cn, cuv)
@@ -691,7 +719,7 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
         "bbox": [float(ext[0]), float(ext[1]), float(ext[2])],
         "volume_px3_abs": vol,
         "thickness_px": hf["T"], "bevel_px": hf["r"],
-        "lod_tris": lod_tris, "lod_iou": lod_ious,
+        "lod_tris": lod_tris, "lod_iou": lod_ious, "lod_src": lod_src,
         "face_kinds": {"front": int((kind == 0).sum()), "side": int((kind == 1).sum()),
                        "back": int((kind == 2).sum())},
     }
@@ -704,7 +732,8 @@ def _finish_relief(rgb, hf, out_dir, p, seg, mask, holes, mode="relief"):
         "metrics": metrics, "seg": seg, "mask": mask, "holes": holes,
         "obj_path": obj, "extra": {"normal_map": os.path.basename(nrm_path),
                                    "lods": lod_tris, "decimator": info["decimator"],
-                                   "high_tris": info["high_tris"]},
+                                   "high_tris": info["high_tris"],
+                                   "lod_iou": lod_ious, "lod_src": lod_src},
         "params": {"mode": mode, "thickness": p["thickness"], "bevel": p["bevel"],
                    "detail": p["detail"], "grid_res": p["grid_res"], "budget": p["budget"],
                    "tex": p["tex"]},

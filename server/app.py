@@ -60,6 +60,23 @@ def _run_job(job_id, img_path, mode="relief"):
             JOBS[job_id].update(status="error", error=str(e), progress=100)
 
 
+def _capabilities():
+    """运行环境能力：可选依赖是否可用（web 控制台据此显示 pymeshlab 是否生效）。"""
+    caps = {"pymeshlab": False, "fast_simplification": False, "depth_model": False}
+    try:
+        import relief
+        caps["pymeshlab"] = bool(relief.has_pm())
+        caps["fast_simplification"] = bool(relief.has_qem())
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        import depth_est
+        caps["depth_model"] = bool(depth_est.is_available())
+    except Exception:  # noqa: BLE001
+        pass
+    return caps
+
+
 def _scope_payload(out_dir):
     """读 report.json 里的输入范围自检（scope），没有就返回空字段。"""
     try:
@@ -134,7 +151,9 @@ class Handler(BaseHTTPRequestHandler):
         u = urlparse(self.path)
         p = unquote(u.path)
         if p == "/api/health":
-            return self._send(200, json.dumps({"ok": True}).encode(), MIME[".json"])
+            payload = {"ok": True}
+            payload.update(_capabilities())
+            return self._send(200, json.dumps(payload).encode(), MIME[".json"])
         if p.startswith("/api/job/"):
             jid = p.split("/")[-1]
             with LOCK:

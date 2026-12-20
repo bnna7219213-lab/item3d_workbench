@@ -9,7 +9,8 @@ cd item3d_workbench
 python server/app.py        # 或双击 start.bat
 ```
 
-浏览器打开 `http://127.0.0.1:8788`。左侧选「重建模式」：**浮雕板件 relief**（默认，单个 UI 元素 / 图标）或 **景物景深 scene**（整幅景物照片 → 2.5D 景深浮雕板）→ 拖拽图片或点选示例 I01–I12 → 后台重建 → 右侧 three.js 展示厅交互查看 → 单文件或打包下载。scene 模式额外显示深度图缩略图与「下载 深度图」按钮。输入不像「单个元素」时，状态下方会显示黄色「范围提示」。
+浏览器打开 `http://127.0.0.1:8788`。左侧选「重建模式」：**浮雕板件 relief**（默认，单个 UI 元素 / 图标）或 **景物景深 scene**（整幅景物照片 → 2.5D 景深浮雕板）→ 拖拽图片或点选示例 I01–I12 → 后台重建 → 右侧 three.js 展示厅交互查看 → 单文件或打包下载。scene 模式额外显示深度图缩略图与「下载 深度图」按钮。输入不像「单个元素」时，状态下方会显示黄色「范围提示」；
+重建完成后会显示「LOD：5000 / 1650 / 500 面 · 减面：pymeshlab」，左下角还会显示运行环境（pymeshlab 是否可用 / 深度模型是否就绪）。
 
 ## 支持范围（能做什么 / 不能做什么）
 
@@ -152,6 +153,8 @@ Dribbble 图片版权归各自作者，只用于本地验证，不要随产物�
 
 Python 3 + `numpy / scipy / scikit-image / opencv-python / pillow`（重建）、`trimesh`（网格检查与 GLB 导出）、
 `fast-simplification`（relief 模式减面；缺失时自动退化为直接建低分辨率网格）。
+可选：`pymeshlab`（GPL-3.0，拓扑保持减面；装了优先用，缺失时自动回退 fast-simplification → 粗体素；
+体积与许可评估见 `docs/pymeshlab_eval.md`）。
 前端 three.js 走 CDN（importmap）。服务端本身**零 pip 依赖**（纯标准库）。
 
 景物深度（scene 模式前置）：`onnxruntime` + `python pipeline/fetch_depth_model.py` 下载

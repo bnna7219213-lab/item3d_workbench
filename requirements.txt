@@ -12,3 +12,6 @@ onnxruntime
 requests
 # 浏览器端用例（tests/test_relief_browser.py）
 playwright
+
+# 可选：拓扑保持减面（GPL-3.0，需自行评估许可；缺失时自动回退 fast-simplification / 粗体素）
+# pymeshlab
