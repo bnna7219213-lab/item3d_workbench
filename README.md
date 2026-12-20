@@ -159,6 +159,12 @@ docker run -p 8788:8788 -v "$PWD/models:/app/models" item3d-workbench
 web 左下角显示 `pymeshlab 2025.7.post1`。许可与 GPL 合规（含 `WITH_PYMESHLAB=0` 的取舍）见 `docs/LICENSES.md`。
 深度模型（99 MB）不打包，首次用 scene 模式前执行 `python pipeline/fetch_depth_model.py` 或挂载 `models/`。
 
+运行期也可禁用 pymeshlab（镜像装了但不想用 GPL 组件时）：`docker run -e ITEM3D_NO_PYMESHLAB=1 ...`，
+`/api/health` 会返回 `pymeshlab: false`、版本为 `null`，重建自动回退。
+
+CI 的 `docker-image` job 会分别构建 `WITH_PYMESHLAB=1` / `=0` 两个变体、起容器跑
+`tests/check_health.py http://127.0.0.1:8788/api/health <1|0>` 校验版本与回退（本地同样可手动跑）。
+
 ## 依赖
 
 `pip install -r requirements.txt`（CI 与本地共用；opencv 用 headless 版即可，代码里没有 GUI 调用）。

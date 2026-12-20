@@ -597,14 +597,17 @@ _PM_OK = None
 
 
 def has_pm():
-    """pymeshlab 是否可用（可选依赖，GPL-3.0；缺失时自动回退 QEM / 粗体素）。"""
+    """pymeshlab 是否可用（可选依赖，GPL-3.0；缺失或设了 ITEM3D_NO_PYMESHLAB 时回退 QEM / 粗体素）。"""
     global _PM_OK
     if _PM_OK is None:
-        try:
-            import pymeshlab  # noqa: F401
-            _PM_OK = True
-        except Exception:  # noqa: BLE001
+        if os.environ.get("ITEM3D_NO_PYMESHLAB"):
             _PM_OK = False
+        else:
+            try:
+                import pymeshlab  # noqa: F401
+                _PM_OK = True
+            except Exception:  # noqa: BLE001
+                _PM_OK = False
     return _PM_OK
 
 

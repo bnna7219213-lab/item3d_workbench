@@ -34,6 +34,10 @@
   运行时会自动回退：**fast-simplification QEM → 粗体素重建**（质量略低，功能不受影响；
   50 张验证集 LOD2 IoU 中位 0.992、最低 0.856）。
 - 也可以只在**离线资产生产**时使用 pymeshlab（不随产品/镜像分发），交付产物只保留 OBJ/GLB/贴图。
+- 镜像里装了 pymeshlab 但运行期不想用：`docker run -e ITEM3D_NO_PYMESHLAB=1 ...`，
+  `relief.has_pm()` 返回 False，`/api/health` 显示 `pymeshlab: false`、`pymeshlab_version: null`，重建走回退链。
+- CI 的 `docker-image` job 会构建 `WITH_PYMESHLAB=1` 与 `=0` 两个变体，并用 `tests/check_health.py`
+  校验 `/api/health` 的 `pymeshlab` 与版本号是否与构建参数一致。
 
 ## 3. 如何确认镜像里装的是哪个版本
 

@@ -71,13 +71,14 @@ def _pkg_version(name):
 
 def _capabilities():
     """运行环境能力：可选依赖是否可用 + 版本号（web 控制台据此显示 pymeshlab 是否生效）。"""
-    caps = {"pymeshlab": False, "pymeshlab_version": _pkg_version("pymeshlab"),
+    caps = {"pymeshlab": False, "pymeshlab_version": None,
             "fast_simplification": False,
             "fast_simplification_version": _pkg_version("fast-simplification"),
             "depth_model": False}
     try:
         import relief
         caps["pymeshlab"] = bool(relief.has_pm())
+        caps["pymeshlab_version"] = _pkg_version("pymeshlab") if caps["pymeshlab"] else None
         caps["fast_simplification"] = bool(relief.has_qem())
     except Exception:  # noqa: BLE001
         pass
