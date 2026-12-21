@@ -26,11 +26,11 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-# pymeshlab 的 manylinux wheel 自带 Qt5/meshlab 库，但系统仍需 libGL/libOpenGL/fontconfig/freetype 等 Qt5 运行库（headless 导入也会加载）
+# pymeshlab 的 manylinux wheel 自带 Qt5/meshlab 库，但系统仍需这些 Qt5/gnutls/krb5 运行库（headless 导入也会加载）
 RUN apt-get update && apt-get install -y --no-install-recommends \
         libgl1 libglib2.0-0 libopengl0 libfontconfig1 libfreetype6 \
         libxkbcommon0 libx11-6 libxcb1 libxcb-cursor0 libxext6 libxrender1 libsm6 libice6 \
-        libdbus-1-3 \
+        libdbus-1-3 libcom-err2 libgmp10 libgpg-error0 libp11-kit0 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt requirements-deploy.txt ./
