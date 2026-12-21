@@ -244,9 +244,11 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
+    # 默认只监听本机回环；容器内由镜像设 HOST=0.0.0.0 使 -p 端口映射可到达
+    host = os.environ.get("HOST", "127.0.0.1")
     port = int(os.environ.get("PORT", "8788"))
-    srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
-    print(f"[item3d_workbench] http://127.0.0.1:{port}")
+    srv = ThreadingHTTPServer((host, port), Handler)
+    print(f"[item3d_workbench] http://{host}:{port}")
     print(f"[outputs] {OUTPUT_DIR}")
     srv.serve_forever()
 

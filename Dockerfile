@@ -20,6 +20,7 @@ ARG PIP_INDEX_URL=https://pypi.org/simple
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
+    HOST=0.0.0.0 \
     PORT=8788 \
     HF_ENDPOINT=https://hf-mirror.com
 
