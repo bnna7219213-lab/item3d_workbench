@@ -594,11 +594,12 @@ def coarse_lod(hf, target, p):
 
 
 _PM_OK = None
+_PM_ERR = None
 
 
 def has_pm():
     """pymeshlab 是否可用（可选依赖，GPL-3.0；缺失或设了 ITEM3D_NO_PYMESHLAB 时回退 QEM / 粗体素）。"""
-    global _PM_OK
+    global _PM_OK, _PM_ERR
     if _PM_OK is None:
         if os.environ.get("ITEM3D_NO_PYMESHLAB"):
             _PM_OK = False
@@ -606,9 +607,15 @@ def has_pm():
             try:
                 import pymeshlab  # noqa: F401
                 _PM_OK = True
-            except Exception:  # noqa: BLE001
+            except Exception as e:  # noqa: BLE001
                 _PM_OK = False
+                _PM_ERR = repr(e)
     return _PM_OK
+
+
+def pm_error():
+    """pymeshlab 导入失败原因（用于 /api/health 诊断；未失败返回 None）。"""
+    return _PM_ERR
 
 
 def _pm_lod(v, f, t):
