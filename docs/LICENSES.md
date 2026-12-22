@@ -65,3 +65,10 @@
 - **深度模型**：`models/depth_anything_v2_small/` 不随镜像打包（99 MB），首次运行 scene 模式前执行
   `python pipeline/fetch_depth_model.py`，或挂载宿主机目录 `-v "$PWD/models:/app/models"`。
 - 若镜像构建时使用国内镜像源，用 `--build-arg PIP_INDEX_URL=https://mirrors.aliyun.com/pypi/simple`。
+- **容器系统运行库**：镜像通过 apt 安装 pymeshlab 导入所需的 Qt5/OpenGL/gnutls/krb5 系统库
+  （`libgl1 libglib2.0-0 libopengl0 libfontconfig1 libfreetype6 libxkbcommon0 libx11-6 libxcb1 libxcb-cursor0
+  libxext6 libxrender1 libsm6 libice6 libdbus-1-3 libcom-err2 libgmp10 libgpg-error0 libp11-kit0`）。
+  这些是发行版包（各自许可，多为 MIT/BSD/LGPL 等），随镜像分发，但**不是本项目源码**，也不改变
+  pymeshlab 的 GPL-3.0 结论；pymeshlab 的 manylinux wheel 自带 Qt5/meshlab 库，这些仅是 slim 镜像上
+  导入时仍需的系统依赖，缺了 `/api/health` 会显示 `pymeshlab: false` 并在 `pymeshlab_error` 给出缺失库名。
+- **容器监听地址**：镜像设 `HOST=0.0.0.0`，`-p 8788:8788` 才能从宿主机访问；本机直跑默认 `127.0.0.1`。

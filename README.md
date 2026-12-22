@@ -162,6 +162,15 @@ web 左下角显示 `pymeshlab 2025.7.post1`。许可与 GPL 合规（含 `WITH_
 运行期也可禁用 pymeshlab（镜像装了但不想用 GPL 组件时）：`docker run -e ITEM3D_NO_PYMESHLAB=1 ...`，
 `/api/health` 会返回 `pymeshlab: false`、版本为 `null`，重建自动回退。
 
+**容器监听地址**：镜像设 `ENV HOST=0.0.0.0`，`-p 8788:8788` 才能从宿主机访问 `/api/health` 与页面；
+本机直接 `python server/app.py` 默认绑定 `127.0.0.1`（不对外暴露），需要时用 `HOST=0.0.0.0 PORT=8788`。
+
+**容器运行库**：镜像通过 apt 安装 pymeshlab 导入所需的 Qt5/OpenGL/gnutls/krb5 系统库
+（`libgl1 libglib2.0-0 libopengl0 libfontconfig1 libfreetype6 libxkbcommon0 libx11-6 libxcb1 libxcb-cursor0
+libxext6 libxrender1 libsm6 libice6 libdbus-1-3 libcom-err2 libgmp10 libgpg-error0 libp11-kit0`）。
+pymeshlab 的 manylinux wheel 自带 Qt5/meshlab 库，但在 slim 镜像上导入时仍需这些系统依赖；缺了会显示
+`pymeshlab: false`，且 `/api/health` 的 `pymeshlab_error` 会给出缺失库名（例如 `libcom_err.so.2`）。
+
 CI 的 `docker-image` job 会分别构建 `WITH_PYMESHLAB=1` / `=0` 两个变体、起容器跑
 `tests/check_health.py http://127.0.0.1:8788/api/health <1|0>` 校验版本与回退（本地同样可手动跑）。
 
